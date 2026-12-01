@@ -15,7 +15,7 @@ Después de [conectar un catálogo comercial](../connect-to-abv/overview.md), [!
 | Oportunidad | Qué hace | Dónde van los cambios aprobados |
 | --- | --- | --- |
 | [Enriquecimiento del catálogo de productos](enrich-product-catalog.md) | Sugiere nombres de productos y descripciones más claros en los casos en los que la copia es fina, vaga o incoherente. | Su catálogo. El destino depende de tu [origen del catálogo](../overview.md#supported-sources). |
-| [Enriquecimiento de la página de detalles del producto](enrich-product-detail-pages.md) | Identifica los detalles del producto a los que los agentes de IA no pueden acceder en la tienda. | Servido a los agentes de IA en el perímetro de la CDN mediante [Optimizar en Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview). La tienda orientada al comprador no cambia. |
+| [Enriquecimiento de la página de detalles del producto](enrich-product-detail-pages.md) | Identifica los detalles del producto a los que los agentes de IA no pueden acceder en la tienda. | Servido a los agentes de IA en el perímetro de la CDN mediante [Optimizar en Edge](https://experienceleague.adobe.com/es/docs/brand-visibility/using/resources/optimize-at-edge/overview). La tienda orientada al comprador no cambia. |
 
 ## Abra las oportunidades de Commerce {#open-opportunities}
 
@@ -48,4 +48,4 @@ Una sugerencia de catálogo implementado se marca **[!UICONTROL Stale]** cuando 
 
 <!-- TBD (SME): Confirm which view Stale suggestions appear in, and whether Stale also applies to PDP enrichment. -->
 
-Para ver los pasos de revisión, implementación y reversión en la interfaz [!DNL Adobe Brand Visibility], consulte la [[!DNL Adobe Brand Visibility] documentación de oportunidades](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog).
+Para ver los pasos de revisión, implementación y reversión en la interfaz [!DNL Adobe Brand Visibility], consulte la [[!DNL Adobe Brand Visibility] documentación de oportunidades](https://experienceleague.adobe.com/es/docs/brand-visibility/using/dashboards/opportunities/enrich-product-catalog).

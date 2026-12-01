@@ -28,11 +28,11 @@ ht-degree: 0%
 
 La oportunidad de enriquecimiento de la página de detalles del producto (PDP) encuentra páginas de producto en las que los agentes de IA no pueden acceder a todos los detalles del producto disponibles en el catálogo conectado. Compara el contenido de la tienda que los agentes de IA pueden leer con los datos del catálogo y las superficies a las que les faltan atributos, variantes y características del producto.
 
-Al implementar una optimización de PDP, se entrega a través de [Optimizar en Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview) en el perímetro de CDN y solo se sirve a los agentes de IA. Los compradores ven las páginas sin cambios y el catálogo, el código de la tienda y el backend comercial no se modifican.
+Al implementar una optimización de PDP, se entrega a través de [Optimizar en Edge](https://experienceleague.adobe.com/es/docs/brand-visibility/using/resources/optimize-at-edge/overview) en el perímetro de CDN y solo se sirve a los agentes de IA. Los compradores ven las páginas sin cambios y el catálogo, el código de la tienda y el backend comercial no se modifican.
 
 El enriquecimiento de PDP funciona de la misma manera para cada [origen de catálogo](../overview.md#supported-sources).
 
-Para revisar e implementar sugerencias, consulte [Enriquecer páginas de detalles del producto](https://experienceleague.adobe.com/en/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages) en la documentación de [!DNL Adobe Brand Visibility].
+Para revisar e implementar sugerencias, consulte [Enriquecer páginas de detalles del producto](https://experienceleague.adobe.com/es/docs/brand-visibility/using/dashboards/opportunities/enrich-product-detail-pages) en la documentación de [!DNL Adobe Brand Visibility].
 
 ## Verificar una optimización implementada {#verify}
 
