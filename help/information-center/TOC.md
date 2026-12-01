@@ -18,9 +18,9 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 885ac15bc30ac9d9fe9ab416db7fdbfcad0ff026
+source-git-commit: 36290545f5b405f0ab8d0e75da8758a16047348d
 workflow-type: tm+mt
-source-wordcount: '127'
+source-wordcount: '132'
 ht-degree: 3%
 ---
 
@@ -39,6 +39,7 @@ ht-degree: 3%
   - [Información general](guidance-and-insights/overview.md)
   - [Diseño de una plataforma de comercio para compradores y agentes de IA](guidance-and-insights/agentic-commerce/architectural-foundations-agentic-commerce.md)
   - [Comercio agéntico en 2027: cinco prioridades para los líderes del comercio](guidance-and-insights/agentic-commerce/five-priorities-commerce-leaders-2027.md)
+  - [Descubrimiento de productos en superficies de IA](guidance-and-insights/agentic-commerce/product-discovery-ai-surfaces.md)
   - [Mejore la detección de productos con Adobe Commerce Live Search](guidance-and-insights/catalog-management/improve-product-discovery-live-search.md)
 - Arquitectura {#architecture}
   - [Información general](architecture-options/overview.md)
