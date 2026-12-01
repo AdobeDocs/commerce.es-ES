@@ -18,10 +18,10 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: 36290545f5b405f0ab8d0e75da8758a16047348d
+source-git-commit: feccf96a0c3dff4ada64a0d95abb8cc14690a159
 workflow-type: tm+mt
-source-wordcount: '132'
-ht-degree: 3%
+source-wordcount: '134'
+ht-degree: 2%
 ---
 
 # Centro de información de Commerce {#information-center}
@@ -49,6 +49,7 @@ ht-degree: 3%
   - [Información general](migration-adoption/overview.md)
 - Guías de implementación {#implementation-guides}
   - [Información general](implementation-guides/overview.md)
+  - [Resumen de integración de [!DNL Adobe Brand Visibility]](implementation-guides/comm-abv-integration-overview.md)
   - [Crear una nueva tienda](implementation-guides/build-new-storefront.md)
   - [Modernizar una tienda existente](implementation-guides/modernize-storefront.md)
   - [Configuración de pagos](implementation-guides/configure-payments.md)
