@@ -34,9 +34,9 @@ feature_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 014ae9bbe0a9bb48e6a5d574af4fc47158ad33dc
+source-git-commit: eaffbfd6845ab15100e2c4a8350c0dfa1f363668
 workflow-type: tm+mt
-source-wordcount: '88'
+source-wordcount: '90'
 ht-degree: 0%
 ---
 
@@ -45,6 +45,7 @@ ht-degree: 0%
 Estas guías recorren recorridos de implementación comunes que abarcan varios productos y servicios de Adobe Commerce. Cada guía enmarca el problema y señala a la documentación autorizada para los pasos detallados.
 
 - [Crear una nueva tienda](build-new-storefront.md)
+- [Resumen de integración de [!DNL Adobe Brand Visibility]](comm-abv-integration-overview.md)
 - [Modernizar una tienda existente](modernize-storefront.md)
 - [Configuración de pagos](configure-payments.md)
 - [Configuración de servicios de Commerce](set-up-commerce-services.md)
