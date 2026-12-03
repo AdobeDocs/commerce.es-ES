@@ -18,9 +18,9 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: feccf96a0c3dff4ada64a0d95abb8cc14690a159
+source-git-commit: 312036f70c4caea47bcdaf89339a2ee3998aa6d3
 workflow-type: tm+mt
-source-wordcount: '134'
+source-wordcount: '142'
 ht-degree: 2%
 ---
 
@@ -30,6 +30,7 @@ ht-degree: 2%
 - Explorar las plataformas y servicios de Commerce {#explore-platforms-and-services}
   - [Plataformas y servicios](portfolio/platform-and-services.md)
   - [Elija una opción de Commerce.](portfolio/choose-commerce-option.md)
+  - [Agentic Commerce](portfolio/agentic-commerce.md)
   - [Operaciones administradas](portfolio/managed-operations.md)
   - [Tiendas](storefronts/overview.md)
   - [Integración de AEM Assets para Commerce](aem-assets/aem-assets-integration.md)
@@ -49,6 +50,8 @@ ht-degree: 2%
   - [Información general](migration-adoption/overview.md)
 - Guías de implementación {#implementation-guides}
   - [Información general](implementation-guides/overview.md)
+  - [Información general sobre Shopper MCP Server](implementation-guides/shopper-mcp-overview.md)
+  - [Resumen de integración de [!DNL Brand Concierge]](implementation-guides/brand-concierge-integration-overview.md)
   - [Resumen de integración de [!DNL Adobe Brand Visibility]](implementation-guides/comm-abv-integration-overview.md)
   - [Crear una nueva tienda](implementation-guides/build-new-storefront.md)
   - [Modernizar una tienda existente](implementation-guides/modernize-storefront.md)
