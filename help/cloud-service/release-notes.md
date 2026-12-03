@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: c1bd52e33427ed9222ef72aadf791d424fff20bb
+source-git-commit: 986d8fdf946b57e2dddef3d11cde569e7c57beb2
 workflow-type: tm+mt
-source-wordcount: '10913'
+source-wordcount: '10925'
 ht-degree: 0%
 ---
 # Notas de la versión
@@ -84,11 +84,11 @@ Obtenga más información en [Administrador de Commerce en la experiencia unific
 
 ## Diciembre de 2026: #1 de la versión {#latest}
 
-[!BADGE espacio aislado]{type=Caution tooltip="Actualmente, los elementos enumerados solo están disponibles en entornos de espacio aislado. Adobe hace que las nuevas versiones estén disponibles primero en entornos limitados para proporcionar tiempo a las pruebas de los próximos cambios antes de que el lanzamiento esté disponible en los entornos de producción."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE Producción]{type=Neutral tooltip="Los elementos enumerados están disponibles actualmente en entornos de producción."}
 
-Los siguientes elementos se lanzarán a los entornos de producción el 2 de diciembre de 2026.
+Los siguientes elementos se lanzaron a los entornos de producción el 2 de diciembre de 2026.
 
 >[!BEGINSHADEBOX]
 
@@ -98,7 +98,7 @@ El extremo REST [`POST /V1/custom-email/send`](https://developer.adobe.com/comme
 
 ### Nominar orígenes de inventario mediante REST
 
-Los siguientes nuevos extremos REST de administrador proporcionan las características de nominación de origen y disponibilidad: <!-- ACCS-1884 -->
+Los siguientes nuevos extremos REST de administrador proporcionan [nominación de origen](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/inventory-source-nomination) y características de disponibilidad: <!-- ACCS-1884 -->
 
 * `GET /V1/carts/:cartId/nominated-sources` y `PUT /V1/carts/:cartId/nominated-sources` leen y establecen el origen de inventario designado para cada elemento del carro de compras.
 * `GET /V1/inventory/source-availability` devuelve la disponibilidad por origen de una tienda.
@@ -126,7 +126,7 @@ Ahora puede excluir elementos individuales del carro de compras de los descuento
 
 ### Recuperar listas de deseos del cliente
 
-Los siguientes nuevos extremos REST le permiten recuperar listas de deseos de clientes: <!-- ACCS-2330 -->
+Los siguientes nuevos extremos REST le permiten recuperar [listas de deseos del cliente](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-wishlists): <!-- ACCS-2330 -->
 
 * `GET /V1/customers/:customerId/wishlists` devuelve las listas de deseos del cliente.
 * `GET /V1/customers/:customerId/wishlists/:wishlistId/items` devuelve los elementos en una lista de artículos deseados con las opciones de productos guardadas.
@@ -139,9 +139,9 @@ Las tarifas personalizadas devueltas por el webhook `plugin.magento.out_of_proce
 
 Las páginas **[!UICONTROL Events List]** ([!UICONTROL System] > [!UICONTROL Events] > [!UICONTROL Events List]) y **[!UICONTROL Webhooks List]** ([!UICONTROL System] > [!UICONTROL Webhooks] > [!UICONTROL Webhooks List]) de [!DNL Commerce Admin] tienen un diseño rediseñado en el que se pueden realizar búsquedas. Puede buscar por nombre de módulo, evento o webhook, seleccionar un elemento para ver su esquema de carga útil (nombres de campo y tipos) en un panel junto a la lista y copiar el esquema como JSON. <!-- CEXT-6999 -->
 
-### Aplicar configuración de empresa durante el registro en tienda
+### Aplicar la configuración de la libreta de direcciones de la empresa durante el registro en tienda
 
-La mutación de GraphQL `createCompany` ahora acepta una entrada `config` opcional que aplica la configuración de la libreta de direcciones de la compañía (`address_book_enabled` y `custom_shipping_address_enabled`) cuando se crea la compañía. <!-- USF-4527 -->
+La mutación de GraphQL [`createCompany` &#x200B;](https://developer.adobe.com/commerce/webapi/graphql/schema/b2b/company/mutations/create#create-a-company-with-address-book-settings) ahora acepta una entrada `config` opcional que aplica la configuración de la libreta de direcciones de la compañía (`address_book_enabled` y `custom_shipping_address_enabled`) cuando se crea la compañía. <!-- USF-4527 -->
 
 Esta opción está desactivada de forma predeterminada. Para habilitarlo, vaya a [!UICONTROL Stores] > [!UICONTROL Settings] > [!UICONTROL Configuration] > [!UICONTROL Customers] > [!UICONTROL Company Configuration] > [!UICONTROL General] y establezca **[!UICONTROL Allow Company Configuration on Storefront Registration]** en **Sí**. Este campo solo aparece cuando **[!UICONTROL Allow Company Registration from the Storefront]** está establecido en **Sí**.
 
