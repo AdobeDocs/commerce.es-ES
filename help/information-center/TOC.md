@@ -18,9 +18,9 @@ feature_v2:
   - id: f08fa0de-a550-4acd-b570-f81cf1d03aaf
     internal-label: Commerce ecosystem
 nudge: true
-source-git-commit: feccf96a0c3dff4ada64a0d95abb8cc14690a159
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '134'
+source-wordcount: '140'
 ht-degree: 2%
 ---
 
@@ -49,6 +49,8 @@ ht-degree: 2%
   - [Información general](migration-adoption/overview.md)
 - Guías de implementación {#implementation-guides}
   - [Información general](implementation-guides/overview.md)
+  - [Información general sobre Shopper MCP Server](implementation-guides/shopper-mcp-overview.md)
+  - [Resumen de integración de [!DNL Brand Concierge]](implementation-guides/brand-concierge-integration-overview.md)
   - [Resumen de integración de [!DNL Adobe Brand Visibility]](implementation-guides/comm-abv-integration-overview.md)
   - [Crear una nueva tienda](implementation-guides/build-new-storefront.md)
   - [Modernizar una tienda existente](implementation-guides/modernize-storefront.md)

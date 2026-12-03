@@ -48,9 +48,9 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 0b8e355a8131e5b7e2f2e6b83e825cc06f245e9c
+source-git-commit: 572624a9d5d86c93dd4ccca846df6f204d5e482d
 workflow-type: tm+mt
-source-wordcount: '1323'
+source-wordcount: '1330'
 ht-degree: 0%
 ---
 
@@ -133,4 +133,6 @@ El comercio electrónico ya no se limita a las tiendas y los resultados de búsq
 * [Políticas](/help/optimizer/setup/policies.md)
 * [Herramientas para desarrolladores de codificación de IA para Adobe Commerce App Builder](/help/cloud-service/migration/coding-tools.md)
 * [API de Commerce](../../apis/commerce-apis.md)
-* [Lista de reproducción de Commerce Developer Agent](https://experienceleague.adobe.com/es/playlists/commerce-developer-agent): vea vídeos técnicos sobre la configuración y el uso de Commerce Developer Agent.
+* [Conectar con el servidor MCP del comprador](/help/shopper-mcp/connect.md)
+* [Resumen de integración de [!DNL Adobe Brand Concierge]](/help/comm-bc-integration/overview.md)
+* [Lista de reproducción de Commerce Developer Agent](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent): vea vídeos técnicos sobre la configuración y el uso de Commerce Developer Agent.
