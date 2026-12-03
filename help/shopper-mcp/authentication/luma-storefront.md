@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Configuración del inicio de sesión en una tienda de Luma
 
-[!BADGE Solo PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."}
+[!BADGE Solo PaaS]{type=Informative url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."}
 
 En una tienda de Luma, el comprador inicia sesión en una página de [!DNL Adobe Commerce], por lo que el inicio de sesión utiliza la sesión de cliente de [!DNL Adobe Commerce]:
 

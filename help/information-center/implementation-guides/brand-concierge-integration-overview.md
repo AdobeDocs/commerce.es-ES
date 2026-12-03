@@ -4,7 +4,7 @@ description: Obtenga información acerca de los datos del catálogo [!DNL Adobe 
 role: Admin, Developer
 feature: Integration
 recommendations: noCatalog
-badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."
+badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."
 source-git-commit: f1b09a6d0b45f85684ffee744854eaab847f5bee
 workflow-type: tm+mt
 source-wordcount: '94'

@@ -12,7 +12,7 @@ ht-degree: 1%
 
 # Resumen de integración de [!DNL Adobe Brand Concierge]
 
-[!DNL Adobe Brand Concierge] es una aplicación de Adobe para generar experiencias conversacionales de marca en el sitio web. Los compradores formulan preguntas en lenguaje natural y [!DNL Adobe Brand Concierge] respuestas con el contenido y los productos de su marca. Para obtener más información, consulte la [[!DNL Adobe Brand Concierge] documentación](https://experienceleague.adobe.com/en/docs/brand-concierge/content/home).
+[!DNL Adobe Brand Concierge] es una aplicación de Adobe para generar experiencias conversacionales de marca en el sitio web. Los compradores formulan preguntas en lenguaje natural y [!DNL Adobe Brand Concierge] respuestas con el contenido y los productos de su marca. Para obtener más información, consulte la [[!DNL Adobe Brand Concierge] documentación](https://experienceleague.adobe.com/es/docs/brand-concierge/content/home).
 
 [!DNL Adobe Commerce] se integra con [!DNL Adobe Brand Concierge] para:
 

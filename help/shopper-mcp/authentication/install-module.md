@@ -12,7 +12,7 @@ ht-degree: 0%
 
 # Instalación del módulo de habilitación de autenticación MCP de comprador
 
-[!BADGE Solo PaaS]{type=Informative url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."}
+[!BADGE Solo PaaS]{type=Informative url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."}
 
 El módulo de habilitación de autenticación MCP de comprador agrega el servidor OAuth 2.0 de [!DNL Adobe Commerce] que permite a los compradores iniciar sesión desde un agente de IA y registrar su tienda con el servidor MCP de comprador. Es el primer paso en [configurar la autenticación de comprador](../authentication.md).
 
@@ -33,7 +33,7 @@ El módulo no proporciona datos de catálogo. Consulte [Requisitos previos](../p
 ## Antes de empezar {#before-you-begin}
 
 - Complete [requisitos previos](../prerequisites.md).
-- Configure las claves de API del conector de servicios de Commerce para el entorno de producción o de zona protegida que desee conectar. Consulte [Conector de servicios de Commerce](https://experienceleague.adobe.com/en/docs/commerce/user-guides/integration-services/saas).
+- Configure las claves de API del conector de servicios de Commerce para el entorno de producción o de zona protegida que desee conectar. Consulte [Conector de servicios de Commerce](https://experienceleague.adobe.com/es/docs/commerce/user-guides/integration-services/saas).
 
 ## Instalación del módulo {#install}
 

@@ -135,4 +135,4 @@ El comercio electrónico ya no se limita a las tiendas y los resultados de búsq
 * [API de Commerce](../../apis/commerce-apis.md)
 * [Conectar con el servidor MCP del comprador](/help/shopper-mcp/connect.md)
 * [Resumen de integración de [!DNL Adobe Brand Concierge]](/help/comm-bc-integration/overview.md)
-* [Lista de reproducción de Commerce Developer Agent](https://experienceleague.adobe.com/en/playlists/commerce-developer-agent): vea vídeos técnicos sobre la configuración y el uso de Commerce Developer Agent.
+* [Lista de reproducción de Commerce Developer Agent](https://experienceleague.adobe.com/es/playlists/commerce-developer-agent): vea vídeos técnicos sobre la configuración y el uso de Commerce Developer Agent.
