@@ -4,7 +4,7 @@ description: Obtenga información acerca de la seguridad avanzada para Adobe Com
 role: Leader, Admin
 feature: Cloud, Security
 recommendations: noCatalog
-badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Solo se aplica a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe)."
+badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Solo se aplica a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe)."
 product_v2:
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
@@ -31,7 +31,7 @@ ht-degree: 0%
 
 Adobe Commerce Advanced Security es un complemento opcional que le ayuda a proteger su tienda de Adobe Commerce en la infraestructura de la nube del tráfico automatizado y de gran volumen. Este tráfico puede interrumpir las ventas, ralentizar el sitio y poner en riesgo a los clientes y sus datos. Advanced Security añade tres protecciones en el perímetro de la red, antes de que el tráfico llegue a su tienda: administración de bots, limitación avanzada de velocidad y protección DDoS de nivel 7 (capa de aplicación). La seguridad avanzada funciona con Fastly, la red de entrega de contenido (CDN) que ya sirve a su tienda de Commerce en la nube.
 
-Esta página explica, a nivel empresarial, lo que hace la seguridad avanzada, lo que no hace y lo que necesita hacer para sacar el máximo partido de ella. Para obtener detalles técnicos, consulte la guía [Seguridad avanzada de Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security).
+Esta página explica, a nivel empresarial, lo que hace la seguridad avanzada, lo que no hace y lo que necesita hacer para sacar el máximo partido de ella. Para obtener detalles técnicos, consulte la guía [Seguridad avanzada de Adobe Commerce](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/cdn/advanced-security).
 
 >[!BEGINSHADEBOX]
 
@@ -75,11 +75,11 @@ La protección DDoS de nivel 7 funciona automáticamente y no necesita configura
 
 >[!NOTE]
 >
->**Cómo funciona la configuración hoy y lo que está planificado.** Actualmente, solicita cambios de configuración mediante un [ticket de soporte de Adobe Commerce](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket) y el equipo de soporte los implementa. A principios de 2027, Adobe planea lanzar una interfaz de autoservicio en el módulo de Fastly para Adobe Commerce, para que pueda administrar sus propias reglas de bots.
+>**Cómo funciona la configuración hoy y lo que está planificado.** Actualmente, solicita cambios de configuración mediante un [ticket de soporte de Adobe Commerce](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket) y el equipo de soporte los implementa. A principios de 2027, Adobe planea lanzar una interfaz de autoservicio en el módulo de Fastly para Adobe Commerce, para que pueda administrar sus propias reglas de bots.
 
 ## Trabajar con seguridad avanzada
 
-1. **Evalúe sus necesidades.** Use la aplicación [Adobe Commerce Traffic Insights](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview) en New Relic para revisar los patrones de tráfico y bots, y hable con el equipo de su cuenta de Adobe sobre si encaja la seguridad avanzada.
+1. **Evalúe sus necesidades.** Use la aplicación [Adobe Commerce Traffic Insights](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview) en New Relic para revisar los patrones de tráfico y bots, y hable con el equipo de su cuenta de Adobe sobre si encaja la seguridad avanzada.
 
 1. **Comprar.** Póngase en contacto con el equipo de su cuenta de Adobe o con el representante de ventas de Adobe.
 
@@ -87,7 +87,7 @@ La protección DDoS de nivel 7 funciona automáticamente y no necesita configura
 
 1. **Solicite la configuración de su caso de uso.** Envíe un ticket de asistencia que describa lo que está viendo y lo que desea proteger: las páginas o API afectadas, el tipo de actividad y cómo desea gestionarla. La asistencia técnica de configura las reglas con usted.
 
-1. **Supervisar y perfeccionar.** Los eventos de seguridad aparecen en los registros de CDN reenviados a su [cuenta de New Relic](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management). Revise regularmente y envíe un ticket siempre que necesite reglas ajustadas. Una vez que la interfaz de autoservicio esté disponible, puede realizar estos cambios usted mismo.
+1. **Supervisar y perfeccionar.** Los eventos de seguridad aparecen en los registros de CDN reenviados a su [cuenta de New Relic](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/monitor/new-relic/log-management). Revise regularmente y envíe un ticket siempre que necesite reglas ajustadas. Una vez que la interfaz de autoservicio esté disponible, puede realizar estos cambios usted mismo.
 
 >[!TIP]
 >
@@ -125,7 +125,7 @@ La seguridad avanzada es una capa dentro de un enfoque de seguridad más amplio.
 
 >[!NOTE]
 >
->Ningún producto de seguridad detiene todas las amenazas. La seguridad avanzada está diseñada para reducir el impacto del tráfico automatizado y de gran volumen en su tienda. No sustituye a un programa de seguridad completo. Para obtener una descripción general completa de lo que Adobe y los clientes son responsables, consulte el [modelo de responsabilidad compartida](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility).
+>Ningún producto de seguridad detiene todas las amenazas. La seguridad avanzada está diseñada para reducir el impacto del tráfico automatizado y de gran volumen en su tienda. No sustituye a un programa de seguridad completo. Para obtener una descripción general completa de lo que Adobe y los clientes son responsables, consulte el [modelo de responsabilidad compartida](https://experienceleague.adobe.com/es/docs/commerce-operations/security-and-compliance/shared-responsibility).
 
 ## Ejemplos de tráfico de bots y opciones de ajuste
 
@@ -174,16 +174,16 @@ Consulte los siguientes recursos para obtener más información sobre la segurid
 
 ### Seguridad avanzada
 
-- [Seguridad avanzada de Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security)
-- [Solicitar seguridad avanzada](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/advanced-security#request-advanced-security)
-- [Adobe Commerce Traffic Insights](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)
+- [Seguridad avanzada de Adobe Commerce](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/cdn/advanced-security)
+- [Solicitar seguridad avanzada](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/cdn/advanced-security#request-advanced-security)
+- [Adobe Commerce Traffic Insights](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/monitor/new-relic/traffic-insights/overview)
 
 ### Directrices de seguridad relacionadas
 
-- [Servicio Firewall de aplicaciones web (WAF)](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/fastly-waf-service)
-- [Protección DDoS de nivel 3 y 4](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/cdn/fastly#ddos-protection)
-- [Modelo de responsabilidad compartida](https://experienceleague.adobe.com/en/docs/commerce-operations/security-and-compliance/shared-responsibility)
+- [Servicio Firewall de aplicaciones web (WAF)](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/cdn/fastly-waf-service)
+- [Protección DDoS de nivel 3 y 4](https://experienceleague.adobe.com/es/docs/commerce-on-cloud/user-guide/cdn/fastly#ddos-protection)
+- [Modelo de responsabilidad compartida](https://experienceleague.adobe.com/es/docs/commerce-operations/security-and-compliance/shared-responsibility)
 
 ### Asistencia
 
-- [Enviar un ticket de asistencia de Adobe Commerce](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)
+- [Enviar un ticket de asistencia de Adobe Commerce](https://experienceleague.adobe.com/es/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide#submit-ticket)
