@@ -29,7 +29,7 @@ La siguiente imagen muestra cómo se envía un catálogo de comercio de terceros
 
 En el siguiente vídeo se muestra la integración entre Adobe Brand Visibility y Adobe Commerce Optimizer mediante una tienda de Salesforce Commerce Cloud.
 
->[!VIDEO](https://video.tv.adobe.com/v/3509183)
+>[!VIDEO](https://video.tv.adobe.com/v/3509186?captions=spa)
 
 ## Ventajas {#benefits}
 
