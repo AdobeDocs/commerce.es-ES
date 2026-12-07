@@ -1,7 +1,7 @@
 ---
-source-git-commit: 3478e3f0162b553d03c4ac4f5b3000b8aabd8c66
+source-git-commit: d437ba8855e08e8bb0303b98bfa329b3416b2ca8
 workflow-type: tm+mt
-source-wordcount: '1209'
+source-wordcount: '1398'
 ht-degree: 0%
 ---
 Las reglas de comercialización combinan lógica con acciones para dar forma al aspecto de los productos en **resultados de búsqueda**, en **listados de productos predeterminados** a través de la **regla de búsqueda predeterminada** y en **páginas de categoría**. Puedes aumentar, enterrar, fijar u ocultar productos y aplicar **clasificación inteligente** para que los anuncios reflejen tus objetivos comerciales. Use **reglas de supresión de búsqueda** para evitar que las consultas de búsqueda coincidentes devuelvan resultados.
@@ -14,7 +14,7 @@ Cada **regla de búsqueda** tiene tres componentes principales:
 
 **Las reglas de categoría** utilizan **selección de categoría** en lugar de las condiciones de consulta de búsqueda; la clasificación inteligente y la clasificación manual funcionan de la misma manera que para la búsqueda, con diferencias indicadas en [Crear y administrar reglas](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add).
 
-Puede combinar varias condiciones y acciones para reglas de búsqueda y programar reglas para que estén activas durante un periodo. Las reglas de supresión de búsqueda utilizan condiciones de consulta para bloquear resultados en lugar de clasificar productos. También puede establecer una **regla de búsqueda predeterminada** que se aplique cuando no se aplique una regla de categoría o búsqueda más específica.
+Puede combinar varias condiciones y acciones para reglas de búsqueda y programar reglas para que estén activas durante un periodo. Las reglas de supresión de búsqueda utilizan condiciones de consulta para bloquear resultados en lugar de clasificar productos. Use una **regla de búsqueda predeterminada** para la clasificación de búsqueda predeterminada y una **[regla de categoría predeterminada](#default-category-rule)** para las categorías sin una regla de categoría específica.
 
 ## Reglas de supresión de búsqueda {#search-suppression-rules}
 
@@ -38,6 +38,14 @@ Los productos excluidos por la **regla de búsqueda predeterminada**, a través 
 ## Reglas de categoría {#category-rules}
 
 **Reglas de categoría** controlan el pedido de productos en **páginas de categoría**. Selecciona una o más categorías y, a continuación, aplica una clasificación inteligente (por ejemplo, más visitados, tendencias) y acciones manuales como anclar, aumentar y enterrar. No utilizan condiciones de consulta de búsqueda. Para ver los pasos de configuración, los tipos de reglas y cómo se aplica la clasificación en la categoría en comparación con la búsqueda, consulte [Crear y administrar reglas](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add).
+
+### Regla de categoría predeterminada {#default-category-rule}
+
+Una **regla de categoría predeterminada** aplica lógica de clasificación y comercialización a todas las categorías que no tienen una regla de categoría específica. Puede definir una única regla de categoría predeterminada en lugar de crear y mantener una regla independiente para cada categoría. No se muestra ningún selector de categorías y no es necesario seleccionar categorías ni configurar condiciones de consulta de búsqueda.
+
+Si una categoría tiene una regla de categoría explícita, esa regla tiene prioridad. Solo se aplica una regla por categoría: la regla de categoría predeterminada y una regla específica de categoría no se apilan ni se acumulan. Las reglas de categoría existentes mantienen su comportamiento.
+
+La regla de categoría predeterminada es independiente de la **regla de búsqueda predeterminada** y no requiere la selección o exportación de una categoría raíz de Adobe Commerce. Utilícelo para una estrategia de categoría de todo el catálogo, como aumentar los productos en todas las categorías y conservar al mismo tiempo las reglas específicas de la categoría para las excepciones. Para obtener instrucciones de configuración, consulte [Crear y administrar una regla de categoría predeterminada](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#default-category-rule).
 
 ## Requisitos
 
@@ -68,11 +76,13 @@ Al componer una regla compleja, puede resultar útil escribirla con sangría par
 
 ## Regla predeterminada
 
-Puede establecer una **regla de búsqueda predeterminada** que se aplique cuando no se proporciona ningún término de búsqueda o cuando no se puede aplicar ninguna otra regla de búsqueda. Si establece la regla predeterminada en Más compradas, las consultas predeterminadas corresponden a ese tipo de clasificación a menos que se las sustituya por un término de búsqueda más específico. No se puede establecer ningún término de búsqueda para la regla predeterminada. **Las reglas de categoría** son independientes: sólo se aplican a las categorías que seleccione y no reemplazan la regla de listado predeterminada.
+Puede establecer una **regla de búsqueda predeterminada** que se aplique cuando no se proporciona ningún término de búsqueda o cuando no se puede aplicar ninguna otra regla de búsqueda. Si establece la regla predeterminada en Más compradas, las consultas predeterminadas corresponden a ese tipo de clasificación a menos que se las sustituya por un término de búsqueda más específico. No se puede establecer ningún término de búsqueda para la regla predeterminada.
+
+Para las páginas de categoría, use una **[regla de categoría predeterminada](#default-category-rule)** para definir la lógica de clasificación y comercialización de reserva. Una regla específica de categoría tiene prioridad sobre la predeterminada para sus categorías asignadas.
 
 ## Orden de prioridad con varias reglas
 
-En esta sección se explica cómo se aplican las reglas de búsqueda de clasificación a la consulta de un comprador y cómo interactúan entre sí. La clasificación de reglas de búsqueda no anula la supresión de búsqueda: cuando una regla de supresión activa coincide con una consulta, la tienda no devuelve ningún producto para esa búsqueda. Las reglas de categoría se aplican a las categorías seleccionadas. Consulte [Crear y administrar reglas](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add) para obtener detalles acerca de la búsqueda, la categoría y las reglas de búsqueda predeterminadas.
+En esta sección se explica cómo se aplican las reglas de búsqueda de clasificación a la consulta de un comprador y cómo interactúan entre sí. La clasificación de reglas de búsqueda no anula la supresión de búsqueda: cuando una regla de supresión activa coincide con una consulta, la tienda no devuelve ningún producto para esa búsqueda. Las reglas de categoría tienen prioridad independiente: una regla de categoría explícita tiene prioridad sobre la regla de categoría predeterminada y las dos reglas no se combinan. Consulte [Crear y administrar reglas](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add) para obtener detalles acerca de los tipos de reglas.
 
 Solo se aplica una regla de búsqueda a un término de búsqueda al mismo tiempo.
 Si se encuentran varias reglas aplicables a una frase de búsqueda, se aplican todas estas reglas. Si hay un conflicto entre dos reglas (`rule 1` que aumenta sku1 pero `rule 2` oculta el mismo SKU), entonces la regla aplicada más recientemente (`rule 2`) tiene prioridad.
