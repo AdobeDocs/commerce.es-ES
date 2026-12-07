@@ -1,16 +1,16 @@
 ---
-source-git-commit: 3478e3f0162b553d03c4ac4f5b3000b8aabd8c66
+source-git-commit: ff83b664230fa36678279aca122f82b2dbbc7f2d
 workflow-type: tm+mt
-source-wordcount: '4826'
+source-wordcount: '5284'
 ht-degree: 0%
 ---
-La creación de una regla requiere la selección de la vista de catálogo en la que se aplica la regla, la configuración de la descripción y el tipo de la regla (búsqueda, supresión de búsqueda, búsqueda predeterminada o categoría), la definición de sus condiciones y clasificación cuando corresponda, la prueba de los resultados si hay una vista previa disponible y la publicación de la regla. Las reglas de supresión de búsqueda no muestran una previsualización.
+La creación de una regla requiere la selección de la vista de catálogo en la que se aplica la regla, la configuración de la descripción y el tipo de la regla (búsqueda, supresión de búsqueda, búsqueda predeterminada, categoría o categoría predeterminada), la definición de sus condiciones y clasificación cuando corresponda, la prueba de los resultados si hay una vista previa disponible y la publicación de la regla. Las reglas de supresión de búsqueda no muestran una previsualización.
 
 ## Crear una regla {#create-a-rule}
 
 1. En el menú, vaya a _Reglas de comercialización_ > **Reglas de comercialización**.
-1. (Opcional) Seleccione la vista de catálogo en la que se aplica la regla mediante la lista desplegable **Vista de catálogo**.
-La regla que cree se vinculará a la vista seleccionada (o a todas las vistas de catálogo si está seleccionada la opción **Todas las vistas**). Consulte [Seleccionar vista de catálogo](workspace.md#select-catalog-view) para ver cómo funciona el ámbito de la vista de catálogo.
+1. (Opcional) Select muestra la vista de catálogo en la que se aplica la regla mediante la lista desplegable **Vista de catálogo**.
+La regla que cree se vinculará a la vista seleccionada (o a todas las vistas de catálogo si está seleccionada la opción **Todas las vistas**). Consulte [Vista de catálogo de Select](workspace.md#select-catalog-view) para ver cómo funciona el ámbito de la vista de catálogo.
 
 1. Haga clic en **[!UICONTROL Create rule]** para iniciar el editor de reglas.
 
@@ -22,8 +22,9 @@ Cada tipo de regla tiene un icono de información en el editor con una breve exp
 
 | Tipo de regla | Finalidad |
 | --- | --- |
-| **Regla de búsqueda predeterminada** | Clasificación y comercialización predeterminadas en todas las listas de productos cuando no se aplica ninguna regla de categoría o búsqueda más específica. Solo puede crear una de estas reglas; no puede contener condiciones. |
-| **Regla de categoría** | Aplica la comercialización y la clasificación a una sola categoría, controlando el pedido del producto en esa página de categoría. |
+| **Regla de búsqueda predeterminada** | Clasificación y comercialización predeterminadas para la búsqueda cuando no se aplica una regla de búsqueda más específica. Solo puede crear una de estas reglas; no puede contener condiciones. |
+| **Regla de categoría predeterminada** | Aplica la clasificación y comercialización predeterminadas a todas las categorías sin una regla de categoría específica. Puede definir una única regla de categoría predeterminada. No se requiere ningún selector de categorías ni condiciones de consulta de búsqueda. |
+| **Regla de categoría** | Aplica la comercialización y la clasificación a las categorías seleccionadas y controla el orden de los productos en esas páginas de categorías. Tiene prioridad sobre la regla de categoría predeterminada sin combinar las dos reglas. |
 | **Regla de búsqueda** | Aplica la comercialización y la clasificación cuando los compradores ejecutan una búsqueda que coincide con las condiciones de consulta de la regla. |
 | **Regla de supresión de búsqueda** | Evita que las consultas de búsqueda coincidentes devuelvan productos, por lo que la tienda muestra una página de resultados de búsqueda con cero productos. La visibilidad del producto a través de la navegación de categorías, páginas de comercialización, recomendaciones y direcciones URL directas del producto no se ve afectada. |
 
@@ -32,7 +33,7 @@ En la sección **Genere su regla**, define el nombre de la regla, la programaci�
 1. En el campo **[!UICONTROL Name]**, escriba un nombre para la regla. Todos los nombres de reglas deben ser únicos.
 1. En el campo **[!UICONTROL Description]**, escriba una descripción para la regla.
 1. En el campo **[!UICONTROL Date range]**, especifique la fecha o el intervalo de fechas en que desea que la regla esté activa.
-1. En la sección **[!UICONTROL Rule applies to]**, seleccione [tipo de regla](#rule-types) que desee usar.
+1. En la sección **[!UICONTROL Rule type & conditions]**, seleccione [tipo de regla](#rule-types) que desee usar.
 
 >[!BEGINTABS]
 
@@ -42,7 +43,7 @@ Una regla de búsqueda aplica lógica de comercialización y clasificación cuan
 
 Las condiciones son los requisitos para almacenar en déclencheur un evento. Una regla puede tener hasta diez condiciones y 25 eventos. Una regla predeterminada no puede tener ninguna condición.
 
-![Seleccionar condición de regla](/help/assets/ccdm-shared/rules/rule-set-condition.png){zoomable="yes"}
+![Condición de regla de Select](/help/assets/ccdm-shared/rules/rule-set-condition.png){zoomable="yes"}
 
 **Condición única**
 
@@ -65,7 +66,7 @@ Inicialmente, el panel de prueba procesa la consulta desde el cuadro de búsqued
 1. Para generar una regla con varias condiciones, haga clic en **Agregar condición**.
 Una regla puede tener hasta diez condiciones. El operador lógico que une dos condiciones se basa en la configuración actual de *Match*. De manera predeterminada, *Match* es `All` y el operador lógico es `AND`.
 
-1. Seleccione la segunda condición e introduzca el texto de consulta requerido.
+1. Select la segunda condición e introduzca el texto de consulta requerido.
 
 1. Para cambiar la lógica de la regla, cambie la configuración **Match** para determinar en qué medida los criterios de búsqueda del comprador deben coincidir con la condición de consulta. Establezca **Match** en una de las siguientes opciones:
 
@@ -87,8 +88,8 @@ Una regla de supresión de búsqueda bloquea los resultados de las consultas que
 >
 >No se muestra una vista previa de las reglas de supresión de búsqueda. Revise las condiciones de la consulta antes de publicar y, a continuación, compruebe las búsquedas coincidentes y no coincidentes en la tienda después de que la regla se active.
 
-1. En **[!UICONTROL Rule applies to]**, seleccione **regla de supresión de búsqueda**.
-1. Seleccione una condición de consulta e introduzca el texto que desea que coincida:
+1. En **[!UICONTROL Rule type & conditions]**, seleccione **regla de supresión de búsqueda**.
+1. Select una condición de consulta e introduzca el texto que desea que coincida:
 
    | Condición | Cuando la consulta está bloqueada | Ejemplo |
    | --- | --- | --- |
@@ -99,15 +100,15 @@ Una regla de supresión de búsqueda bloquea los resultados de las consultas que
 
 1. Complete [los pasos de programación y publicación](#schedule-publish-search-suppression).
 
-Para ver el ámbito y las interacciones con otras reglas, consulte [Reglas de supresión de búsqueda](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules).
+Para ver el ámbito y las interacciones con otras reglas, consulte [Reglas de supresión de búsqueda](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules).
 
 >[!TAB Regla de categoría]
 
 Las reglas de categoría controlan cómo se ordenan los productos en **páginas de categoría**. Combine **reglas de categoría** con **clasificación inteligente** y **acciones manuales** para revisar la detección, ejecutar promociones y alinear páginas de categoría con su estrategia.
 
-**Seleccionar categorías**
+**Categorías de Select**
 
-En **Categorías**, seleccione una o más categorías para la regla. Las categorías seleccionadas aparecen debajo del control para que pueda confirmar el ámbito. Seleccione las categorías de cualquiera de las siguientes maneras:
+En **Categorías**, seleccione una o más categorías para la regla. Las categorías seleccionadas aparecen debajo del control para que pueda confirmar el ámbito. Categorías de Select de cualquiera de las siguientes maneras:
 
 - **Examine el árbol de categorías**: para cargar categorías secundarias inmediatas, expanda una categoría. Para ir a un nivel más profundo, expanda la categoría secundaria. El árbol carga un nivel a la vez.
 - **Buscar por nombre de categoría**: escriba un nombre de categoría en el campo **Buscar y seleccionar categorías**. Los resultados de búsqueda incluyen nombres de categoría coincidentes de todo el catálogo, incluidas las categorías fuera de la rama expandida actualmente. La búsqueda no coincide con el texto de ruta de categoría.
@@ -116,7 +117,7 @@ Cuando varias categorías tengan nombres similares, utilice la ruta de acceso a 
 
 >[!NOTE]
 >
->Al expandir una categoría, solo se cargan sus categorías secundarias para su exploración. No selecciona la categoría ni aplica la regla a sus subcategorías. Seleccione una categoría para añadirla a la regla. Para aplicar la regla a las subcategorías de una categoría, use **Aplicar a las subcategorías** del menú de acción de la categoría, que se describe a continuación.
+>Al expandir una categoría, solo se cargan sus categorías secundarias para su exploración. No selecciona la categoría ni aplica la regla a sus subcategorías. Select una categoría para añadirla a la regla. Para aplicar la regla a las subcategorías de una categoría, use **Aplicar a las subcategorías** del menú de acción de la categoría, que se describe a continuación.
 
 >[!TIP]
 >
@@ -132,17 +133,45 @@ Cuando varias categorías tengan nombres similares, utilice la ruta de acceso a 
 
    ![Menú de acción de categoría](/help/assets/ccdm-shared/rules/category-action-menu.png){zoomable="yes"}
 
+>[!TAB Regla de categoría predeterminada]
+
+Una regla de categoría predeterminada proporciona lógica de clasificación y comercialización para todas las categorías sin una regla de categoría específica. A diferencia de una regla específica de la categoría, no muestra un selector de categoría. No es necesario seleccionar una categoría raíz ni aplicar la regla a las subcategorías.
+
+En **[!UICONTROL Rule type & conditions]**, seleccione **Regla de categoría predeterminada** y, a continuación, configure la lógica de clasificación y comercialización. Siga [Crear y administrar una regla de categoría predeterminada](#default-category-rule) para publicar y comprobar la regla.
+
+Solo se aplica una regla por categoría. Una regla de categoría explícita reemplaza la regla de categoría predeterminada para esa categoría; sus acciones no se apilan con las acciones de la regla predeterminada.
+
 >[!ENDTABS]
+
+### Crear y administrar una regla de categoría predeterminada {#default-category-rule}
+
+Use una sola **regla de categoría predeterminada** para establecer una estrategia de comercialización compartida sin mantener una regla para cada categoría. La información sobre herramientas del tipo de regla dice: &quot;Aplica una lógica de clasificación y comercialización global predeterminada a todas las categorías cuando no coincide ninguna regla de categoría más específica&quot;.
+
+1. Abra **Reglas de comercialización** > **Reglas de comercialización**.
+1. Select **Todas las vistas** o la **vista de catálogo** específica donde se debe aplicar la regla.
+1. Haga clic en **[!UICONTROL Create rule]**.
+1. Escriba un **Nombre** único y una **Descripción** que identifique la regla como la categoría predeterminada.
+1. En **[!UICONTROL Rule type & conditions]**, seleccione **Regla de categoría predeterminada**.
+
+   No se muestra ningún selector de categoría. La regla cubre automáticamente las categorías sin una regla de categoría específica; no se requiere selección de categoría raíz ni exportación.
+
+1. Configure la lógica de clasificación y comercialización, como una estrategia de [clasificación inteligente](#intelligent-ranking) o acciones de [clasificación manual](#manual-ranking) para impulsar los productos en todas las categorías.
+1. Establezca **Intervalo de fechas**, revise la configuración y haga clic en **Guardar y publicar**.
+1. Una vez que la regla se active, compruebe una categoría sin una regla explícita y una categoría con su propia regla en la tienda. El primero utiliza la regla de categoría predeterminada; el segundo utiliza únicamente su regla específica de categoría. Espere hasta 15 minutos para que se actualicen los resultados en caché.
+
+Por ejemplo, use la regla de categoría predeterminada para clasificar los productos por **Más visitados**, mientras que una categoría de temporada usa su propia regla para promocionar los productos de campaña. La categoría de temporada no recibe también la clasificación o las acciones de comercialización de la regla predeterminada.
+
+Para actualizar la regla de categoría predeterminada, localícela en el área de trabajo y seleccione **Más** (...) > **Editar**. Cambie su clasificación, acciones de comercialización o detalles y, a continuación, haga clic en **Guardar y publicar**. Edite el valor predeterminado existente en lugar de crear otro. Las reglas específicas de categoría existentes y su comportamiento no se ven afectados.
 
 ### Crear y administrar reglas de supresión de búsqueda {#search-suppression-rules}
 
 Utilice este flujo de trabajo para bloquear los términos de búsqueda sin cambiar la visibilidad del producto en ninguna otra parte de la tienda.
 
 1. Abra **Reglas de comercialización** > **Reglas de comercialización**.
-1. Seleccione **Todas las vistas** o la **Vista de catálogo** específica donde la restricción sea necesaria.
+1. Select **Todas las vistas** o la **vista de catálogo** específica donde la restricción es necesaria.
 1. Haga clic en **[!UICONTROL Create rule]**.
 1. Escriba un **Nombre** único y una **Descripción** que explique la restricción.
-1. En **[!UICONTROL Rule applies to]**, seleccione **regla de supresión de búsqueda**.
+1. En **[!UICONTROL Rule type & conditions]**, seleccione **regla de supresión de búsqueda**.
 1. Configurar **La consulta es**, **La consulta contiene**, **La consulta comienza con** o **La consulta termina con**, como se describe en la ficha **Regla de supresión de búsqueda** anterior.
 1. Complete [los pasos de programación y publicación](#schedule-publish-search-suppression).
 
@@ -167,14 +196,14 @@ El ámbito de la vista de catálogo no se puede cambiar después de crearlo. Par
 #### Habilitar o deshabilitar una regla de supresión de búsqueda
 
 1. En el área de trabajo *Reglas de comercialización*, busque la regla y abra **Más** (...) menú.
-1. Seleccione **Deshabilitar regla** para detener la aplicación de la restricción de búsqueda o **Habilitar regla** para aplicarla según sus fechas configuradas.
+1. Select **Deshabilite la regla** para detener la aplicación de la restricción de búsqueda o **Habilite la regla** para aplicarla según sus fechas configuradas.
 1. Confirme el estado de la regla en el espacio de trabajo.
 
-Al deshabilitar una regla se conserva su configuración. Para cambiar sus condiciones o programación, edite y publique la regla. Consulte [Workspace de reglas de comercialización](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/workspace) para obtener más información.
+Al deshabilitar una regla se conserva su configuración. Para cambiar sus condiciones o programación, edite y publique la regla. Consulte [Workspace de reglas de comercialización](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/workspace) para obtener más información.
 
 ### Clasificación inteligente {#intelligent-ranking}
 
-La clasificación inteligente ordena los productos mediante **señales de comportamiento** y, cuando corresponde, IA. Se aplica a **reglas de búsqueda**, **reglas de búsqueda predeterminadas** y **reglas de categoría** (páginas de categoría). Para las **búsquedas** del comprador, la clasificación también pesa **relevancia textual** para la consulta; las **páginas de categoría** no utilizan el texto de consulta de la misma manera: el editor se centra en estrategias de comportamiento.
+La clasificación inteligente ordena los productos mediante **señales de comportamiento** y, cuando corresponde, IA. Se aplica a **reglas de búsqueda**, **reglas de búsqueda predeterminadas**, **reglas de categoría** y **regla de categoría predeterminada** (páginas de categoría). Para las **búsquedas** del comprador, la clasificación también pesa **relevancia textual** para la consulta; las **páginas de categoría** no utilizan el texto de consulta de la misma manera: el editor se centra en estrategias de comportamiento.
 
 Los propietarios de tiendas pueden definir estrategias como las siguientes. Las etiquetas exactas y las ventanas de tiempo coinciden con el editor de reglas y difieren ligeramente por tipo de regla.
 
@@ -187,7 +216,7 @@ Los propietarios de tiendas pueden definir estrategias como las siguientes. Las 
 - **Tendencia**: Enfatiza la popularidad reciente (para búsquedas, vistas de página de las últimas 72 horas para eventos en segundo plano y 24 horas para eventos en primer plano).
 - **Ninguno**: para búsquedas y listados predeterminados, los productos se ordenan por **Relevancia**. Para **reglas de categoría**, utiliza el orden de comercialización predeterminado para la categoría cuando no elige otra estrategia inteligente.
 
-Seleccione la estrategia para la regla. El panel **[!UICONTROL Test your rule]** muestra los resultados esperados para las reglas orientadas a la búsqueda; **reglas de categoría** utilizan la vista previa de categoría.
+Select define la estrategia para la regla. El panel **[!UICONTROL Test your rule]** muestra los resultados esperados para las reglas orientadas a la búsqueda; **reglas de categoría** utilizan la vista previa de categoría.
 
 #### Señales de comportamiento para productos y variantes configurables {#behavioral-signals-variants}
 
@@ -269,7 +298,7 @@ Para mejorar la búsqueda de productos mediante reglas, consulte [reglas de bús
 
 Para obtener información acerca de cómo establecer pesos de búsqueda:
 
-- Para todas las implementaciones de Adobe Commerce, consulte [Resultados de búsqueda](https://experienceleague.adobe.com/es/docs/commerce-admin/catalog/catalog/search/search-results) en la _Guía de administración de catálogos_.
+- Para todas las implementaciones de Adobe Commerce, consulte [Resultados de búsqueda](https://experienceleague.adobe.com/en/docs/commerce-admin/catalog/catalog/search/search-results) en la _Guía de administración de catálogos_.
 - Para implementaciones independientes de Adobe Commerce Optimizer, consulte la [API de REST de metadatos](https://developer.adobe.com/commerce/services/reference/rest/#operation/createProductMetadata) en la _Guía para desarrolladores de servicios de comercialización_.
 
 ### Clasificación manual {#manual-ranking}
@@ -307,7 +336,7 @@ Cuando **[!UICONTROL Hide a product]** está configurado en la **regla de búsqu
 
 >[!AVAILABILITY]
 >
->Esta característica está en [beta](https://experienceleague.adobe.com/es/docs/commerce-operations/release/beta#attribute-ranking-public-beta).
+>Esta característica está en [beta](https://experienceleague.adobe.com/en/docs/commerce-operations/release/beta#attribute-ranking-public-beta).
 
 **La clasificación de atributos** aplica automáticamente una acción **[!UICONTROL Boost]**, **[!UICONTROL Bury]** o **[!UICONTROL Hide]** a cada producto que coincide con una o más condiciones de atributo, sin que sea necesario seleccionar SKU individuales. La clasificación de atributos aparece en el editor de reglas junto con [Clasificación inteligente](#intelligent-ranking) y [Clasificación manual](#manual-ranking), y está disponible para la regla de **Todos los productos**, **reglas de búsqueda** y **reglas de categoría**. Utilícelo para escalar la comercialización en catálogos grandes, por ejemplo, impulsando cada producto de una marca determinada o enterrando cada producto en un color discontinuado.
 
@@ -348,6 +377,8 @@ Una sola regla puede tener hasta 25 condiciones de atributo, el mismo límite qu
 
 Para las reglas de supresión de búsqueda, sigue [Programar y publicar una regla de supresión de búsqueda](#schedule-publish-search-suppression) en su lugar. Estas reglas no muestran una previsualización.
 
+Para la regla de categoría predeterminada, siga [Crear y administrar una regla de categoría predeterminada](#default-category-rule), incluida la verificación en páginas de categoría con y sin una regla específica.
+
 1. Examine los resultados de la regla en el panel de prueba.
 1. Si la regla tiene varias consultas, pruebe cada una de ellas que pueda verse afectada por la regla.
 1. Una vez finalizado, haga clic en **Guardar y publicar**.
@@ -362,7 +393,7 @@ Para las reglas de supresión de búsqueda, sigue [Programar y publicar una regl
 
 ## Editar, ver y eliminar reglas {#edit-view-and-delete-rules}
 
-Para actualizar las propiedades de las reglas existentes, siga estas instrucciones. No se puede cambiar la vista de catálogo (ámbito) de una regla una vez creada; el ámbito se establece al crear la regla. Ver [Seleccionar vista de catálogo](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view).
+Para actualizar las propiedades de las reglas existentes, siga estas instrucciones. No se puede cambiar la vista de catálogo (ámbito) de una regla una vez creada; el ámbito se establece al crear la regla. Ver [vista de catálogo de Select](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/workspace#select-catalog-view).
 
 ### Editar regla
 
@@ -441,7 +472,7 @@ Esta opción proporciona una forma rápida de ver todos los parámetros de regla
 | Campo | Descripción |
 | --- | --- |
 | Nombre | Nombre de la regla. Los nombres de las reglas deben ser únicos. |
-| Tipo de regla | **Regla de búsqueda predeterminada**, **Consulta** (condiciones de búsqueda específicas), **Regla de supresión de búsqueda** (bloques que coinciden con consultas) o **Categoría** (páginas de categoría), según **La regla se aplica a**. |
+| Tipo de regla | **Regla de búsqueda predeterminada**, **Regla de categoría predeterminada** (categorías sin una regla específica), **Regla de búsqueda** (condiciones de búsqueda específicas), **Regla de supresión de búsqueda** (bloques que coinciden con las consultas) o **Regla de categoría** (páginas de categoría seleccionadas), seleccionadas en **Tipo de regla y condiciones**. |
 | Fecha de inicio | La fecha de inicio de la regla, si está programada. |
 | Fecha de finalización | La fecha de finalización de la regla, si está programada. |
 | Descripción | Breve descripción de la regla. |

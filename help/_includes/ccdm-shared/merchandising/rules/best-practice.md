@@ -1,12 +1,12 @@
 ---
-source-git-commit: e3be9274ca8db80d3559b24a5c8be36f5d61b2ba
+source-git-commit: d437ba8855e08e8bb0303b98bfa329b3416b2ca8
 workflow-type: tm+mt
-source-wordcount: '913'
+source-wordcount: '1178'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.es-ES/blob/main/help/_includes/ccdm-shared/merchandising/rules/best-practice.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/rules/best-practice.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -16,11 +16,11 @@ This includes related images in help/assets/ccdm-shared/.
 
 # Prácticas recomendadas de reglas de comercialización
 
-Para optimizar la conversión y los ingresos, implemente **reglas de búsqueda** efectivas, una regla de **listado predeterminado** sólida y **[reglas de categoría](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#rule-types)**. Ajuste las clasificaciones con los datos de ventas, las existencias, las promociones y la [clasificación inteligente](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking).
+Para optimizar la conversión y los ingresos, implemente **reglas de búsqueda** efectivas, una **regla de búsqueda predeterminada** sólida, una **regla de categoría predeterminada** y **[reglas de categoría de destino](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types)**. Ajuste las clasificaciones con los datos de ventas, las existencias, las promociones y la [clasificación inteligente](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking).
 
-Use [reglas de supresión de búsqueda](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules) solo cuando las consultas de comprador coincidentes deban devolver cero productos, no cuando los productos necesiten una clasificación diferente.
+Use [reglas de supresión de búsqueda](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules) solo cuando las consultas de comprador coincidentes deban devolver cero productos, no cuando los productos necesiten una clasificación diferente.
 
-Es crucial establecer una **regla predeterminada** bien pensada. Su [regla predeterminada](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/overview#default-rule) determina cómo se ordenan inicialmente los resultados de búsqueda cuando no se aplica ninguna regla de búsqueda más específica, lo que mejora la probabilidad de detección y compra. Revíselo regularmente para que siga el ritmo de las necesidades y campañas del comprador.
+Es crucial establecer incumplimientos de pago bien pensados. Su [regla de búsqueda predeterminada](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-rule) determina cómo se ordenarán inicialmente los resultados de la búsqueda cuando no se aplique una regla de búsqueda más específica. La [regla de categoría predeterminada](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule) proporciona clasificación y comercialización para categorías sin una regla específica. Revise ambos con regularidad para que sigan el ritmo de las necesidades y campañas del comprador.
 
 ## Sugerencias para optimizar las reglas de búsqueda
 
@@ -30,20 +30,30 @@ Es crucial establecer una **regla predeterminada** bien pensada. Su [regla prede
 - Priorice ligeramente los productos con márgenes de beneficio más altos sin poner en riesgo la relevancia.
 - Resaltar productos que están a la venta o que forman parte de promociones especiales.
 - Defina automáticamente reglas de búsqueda durante los periodos de promoción o ventas utilizando el intervalo de fechas durante el periodo de promoción.
-- Adapte los resultados de búsqueda según el comportamiento de cada comprador mediante [clasificación inteligente](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking), como &quot;recomendado para usted&quot;, &quot;más visitados&quot;, etc.
-- Cuando se selecciona una estrategia inteligente distinta de **None**, se debe ajustar **[Aumento inteligente de la clasificación](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** por regla y validar en **Probar la regla** antes de publicar.
+- Adapte los resultados de búsqueda según el comportamiento de cada comprador mediante [clasificación inteligente](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking), como &quot;recomendado para usted&quot;, &quot;más visitados&quot;, etc.
+- Cuando se selecciona una estrategia inteligente distinta de **None**, se debe ajustar **[Aumento inteligente de la clasificación](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** por regla y validar en **Probar la regla** antes de publicar.
 - Utilice siempre el panel &quot;Probar la regla&quot; para obtener una vista previa de cómo la estrategia de clasificación inteligente afecta a los resultados de búsqueda reales de diferentes consultas.
 
 ## Sugerencias para reglas de categoría
 
-- Use [reglas de categoría](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#rule-types) en **páginas de categoría** con mucho tráfico o con mucho margen donde los pedidos revisados importen tanto como la búsqueda; por ejemplo, colecciones de temporada o departamentos destacados.
-- Alinee la **clasificación inteligente** (por ejemplo, tendencias, más visitados) con la forma en que los compradores examinan esa categoría; las páginas de categoría no utilizan el texto de consulta de búsqueda como lo hacen las reglas de búsqueda. Consulte [Clasificación inteligente](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking). Para métodos inteligentes distintos de **None**, use **[Aumento de clasificación inteligente](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** y vista previa de categoría para ajustar la fuerza de comportamiento de esa regla de categoría.
-- Aplique **pin**, **boost** y **bury** de forma coherente con su plan de campaña; recuerde que las posiciones manuales normalmente se aplican únicamente cuando el comprador utiliza el **orden predeterminado** para el anuncio. Ver [Clasificación manual](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#manual-ranking).
+- Comience con una **regla de categoría predeterminada** para la estrategia compartida y, a continuación, cree reglas específicas de categoría únicamente cuando una categoría necesite comercialización diferente. La regla específica reemplaza la predeterminada para esa categoría; no se añade a ella.
+- Use [reglas de categoría](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#rule-types) en **páginas de categoría** con mucho tráfico o con mucho margen donde los pedidos revisados importen tanto como la búsqueda; por ejemplo, colecciones de temporada o departamentos destacados.
+- Alinee la **clasificación inteligente** (por ejemplo, tendencias, más visitados) con la forma en que los compradores examinan esa categoría; las páginas de categoría no utilizan el texto de consulta de búsqueda como lo hacen las reglas de búsqueda. Consulte [Clasificación inteligente](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking). Para métodos inteligentes distintos de **None**, use **[Aumento de clasificación inteligente](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#intelligent-ranking-boost)** y vista previa de categoría para ajustar la fuerza de comportamiento de esa regla de categoría.
+- Aplique **pin**, **boost** y **bury** de forma coherente con su plan de campaña; recuerde que las posiciones manuales normalmente se aplican únicamente cuando el comprador utiliza el **orden predeterminado** para el anuncio. Ver [Clasificación manual](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#manual-ranking).
 - Obtenga una vista previa en el flujo de reglas **category** en el editor y valide en la tienda después de la publicación, la misma disciplina que usa para el panel &quot;Probar la regla&quot; en la búsqueda.
+
+## Prácticas recomendadas para reglas de categoría predeterminadas {#default-category-rule-best-practices}
+
+- Use la **[regla de categoría predeterminada](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule)** para objetivos de comercialización generales, como impulsar los productos promocionados entre categorías, en lugar de crear la misma regla para cada categoría.
+- Elija una estrategia de clasificación que tenga sentido en diferentes grupos de categorías. Por ejemplo, use **Más visitados** como línea de base y luego use una regla específica de categoría para una colección estacional que necesite un pedido seleccionado.
+- Incluya todas las acciones necesarias en cada regla específica de categoría. Las acciones predeterminadas no se heredan: si la opción predeterminada aumenta un producto promocionado, pero una categoría tiene su propia regla, ese aumento no se aplica allí a menos que también lo configure en la regla específica de la categoría.
+- No utilice una selección de categoría raíz como captador global. La regla de categoría predeterminada no requiere selector de categoría y no depende de la exportación de categorías raíz de Adobe Commerce.
+- Asigne un nombre descriptivo al valor predeterminado, como `Default category - Most viewed`, para distinguirlo de la regla de búsqueda predeterminada y de las campañas específicas de la categoría.
+- Después de publicar los cambios, compruebe varias categorías sin reglas específicas, así como una categoría con su propia regla. Confirme que el valor predeterminado solo se aplica cuando está previsto y que la comercialización específica de la categoría existente no cambia.
 
 ## Prácticas recomendadas y casos de uso para la supresión de búsquedas {#search-suppression-best-practices}
 
-Una regla de supresión de búsqueda bloquea los resultados de las consultas que cumplen sus condiciones, por lo que la tienda muestra una página de resultados de búsqueda sin ningún producto. El editor de reglas no proporciona una previsualización para reglas de supresión. Use la condición más estricta que cumpla la restricción y, a continuación, siga [Crear y administrar reglas de supresión de búsqueda](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Cuando la regla se active, compruebe las búsquedas coincidentes y no coincidentes en la tienda. Compruebe la presentación real sin resultados de la tienda.
+Una regla de supresión de búsqueda bloquea los resultados de las consultas que cumplen sus condiciones, por lo que la tienda muestra una página de resultados de búsqueda sin ningún producto. El editor de reglas no proporciona una previsualización para reglas de supresión. Use la condición más estricta que cumpla la restricción y, a continuación, siga [Crear y administrar reglas de supresión de búsqueda](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). Cuando la regla se active, compruebe las búsquedas coincidentes y no coincidentes en la tienda. Compruebe la presentación real sin resultados de la tienda.
 
 | Caso de uso | Configuración sugerida | Qué comprobar |
 | --- | --- | --- |

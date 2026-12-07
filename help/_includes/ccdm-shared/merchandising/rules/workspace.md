@@ -1,12 +1,12 @@
 ---
-source-git-commit: e3be9274ca8db80d3559b24a5c8be36f5d61b2ba
+source-git-commit: ff83b664230fa36678279aca122f82b2dbbc7f2d
 workflow-type: tm+mt
-source-wordcount: '1154'
+source-wordcount: '1388'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.es-ES/blob/main/help/_includes/ccdm-shared/merchandising/rules/workspace.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/rules/workspace.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -16,7 +16,7 @@ This includes related images in help/assets/ccdm-shared/.
 
 # Workspace de reglas de comercialización
 
-El área de trabajo *Reglas de comercialización* enumera la selección actual de reglas y su estado, y proporciona acceso a las herramientas que necesita para crear y administrar reglas. Puede asignar el ámbito de las reglas a todas las [vistas de catálogo](https://experienceleague.adobe.com/es/docs/commerce/optimizer/setup/catalog-view) (globales) o a una sola vista de catálogo. Consulte [Seleccionar vista de catálogo](#select-catalog-view) para ver cómo filtrar por vista de catálogo y crear reglas por vista de catálogo. Desde el espacio de trabajo puede:
+El área de trabajo *Reglas de comercialización* enumera la selección actual de reglas y su estado, y proporciona acceso a las herramientas que necesita para crear y administrar reglas. Puede asignar el ámbito de las reglas a todas las [vistas de catálogo](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view) (globales) o a una sola vista de catálogo. Consulte [Vista de catálogo de Select](#select-catalog-view) para ver cómo filtrar por vista de catálogo y crear reglas por vista de catálogo. Desde el espacio de trabajo puede:
 
 - Buscar reglas
 - Ver detalles de la regla
@@ -24,9 +24,21 @@ El área de trabajo *Reglas de comercialización* enumera la selección actual d
 - Eliminar reglas
 - Acceso al editor de reglas
 
-El área de trabajo también incluye **[reglas de supresión de búsqueda](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**. Utilice los mismos controles de administración de reglas para editar, programar, habilitar o deshabilitar estas reglas. Para configurar las condiciones de consulta y publicar cambios, vea [Crear y administrar reglas de supresión de búsqueda](https://experienceleague.adobe.com/es/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). No se muestra una vista previa de las reglas de supresión de búsqueda.
+El área de trabajo también incluye **[reglas de supresión de búsqueda](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#search-suppression-rules)**. Utilice los mismos controles de administración de reglas para editar, programar, habilitar o deshabilitar estas reglas. Para configurar las condiciones de consulta y publicar cambios, vea [Crear y administrar reglas de supresión de búsqueda](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#search-suppression-rules). No se muestra una vista previa de las reglas de supresión de búsqueda.
 
 ![Workspace de reglas de comercialización](/help/assets/ccdm-shared/rules/rules-workspace.png)
+
+## Administrar la regla de categoría predeterminada {#default-category-rule}
+
+La **regla de categoría predeterminada** es un tipo de regla independiente de **regla de categoría** y **regla de búsqueda predeterminada**. Proporciona lógica de clasificación y comercialización para todas las categorías sin una regla de categoría específica. Puede definir una única regla de categoría predeterminada; no necesita seleccionar categorías ni una categoría raíz de Adobe Commerce.
+
+En el área de trabajo, busque **Categoría predeterminada** en la columna **Condiciones** para identificar la regla de categoría predeterminada. Las reglas específicas de la categoría muestran **Categoría**, mientras que la regla de búsqueda predeterminada muestra **Predeterminado**.
+
+1. Para crear la regla, haga clic en **[!UICONTROL Create rule]** y seleccione **Regla de categoría predeterminada** en **[!UICONTROL Rule type & conditions]**. Siga [Crear y administrar una regla de categoría predeterminada](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/add#default-category-rule).
+1. Para actualizar el valor predeterminado existente, busque la fila marcada **Categoría predeterminada** y seleccione **Más** (...) > **Editar**. Revise su clasificación, sus acciones de comercialización y sus detalles. Luego, haga clic en **Guardar y publicar**.
+1. Después de la publicación, compruebe las páginas de categoría sin una regla específica para comprobar el comportamiento predeterminado. Compruebe también una categoría con su propia regla para confirmar que la comercialización existente permanece sin cambios.
+
+Una regla específica de categoría tiene prioridad sobre la regla de categoría predeterminada. Solo se aplica una regla a cada categoría; las reglas no se apilan. Para ver el comportamiento de reserva, consulte [Regla de categoría predeterminada](https://experienceleague.adobe.com/en/docs/commerce/optimizer/merchandising/rules/overview#default-category-rule).
 
 ## Mostrar u ocultar columnas
 
@@ -76,6 +88,7 @@ Para una **regla de supresión de búsqueda**, al deshabilitar la regla se impid
 | Columna | Descripción |
 |--- |--- |
 | Nombre | Nombre de la regla. |
+| Condiciones | Identifica el tipo de regla: **categoría predeterminada**, **categoría**, **búsqueda**, **predeterminada** (regla de búsqueda predeterminada) o **supresión** (regla de supresión de búsqueda). |
 | Última actualización | La fecha en la que se actualizó la regla por última vez. |
 | Fecha de inicio | La fecha de inicio de una regla programada. |
 | Fecha de finalización | La fecha de finalización de una regla programada. |
@@ -86,7 +99,7 @@ Para una **regla de supresión de búsqueda**, al deshabilitar la regla se impid
 | Control | Descripción |
 |--- |--- |
 | Añadir regla | Abre el [editor de reglas](add.md). |
-| Vista de catálogo | Filtra la tabla a las reglas que se aplican a la vista de catálogo seleccionada. También establece el ámbito cuando [crea una regla](add.md). Opciones: *Todas las vistas* o una [vista de catálogo](https://experienceleague.adobe.com/es/docs/commerce/optimizer/setup/catalog-view) específica. Ver [Seleccionar vista de catálogo](#select-catalog-view). |
+| Vista de catálogo | Filtra la tabla a las reglas que se aplican a la vista de catálogo seleccionada. También establece el ámbito cuando [crea una regla](add.md). Opciones: *Todas las vistas* o una [vista de catálogo](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view) específica. Ver [vista de catálogo de Select](#select-catalog-view). |
 | Estado | Filtra la lista de reglas por estado. Opciones: Todo, Activo, Inactivo, Programado |
 | ![Selector de columna](/help/assets/ccdm-shared/rules/btn-show-hide-columns.png) | Especifica las columnas visibles en la cuadrícula. Opciones: Última actualización, Fecha de inicio, Fecha de finalización, Estado |
 | Buscar | Busca una regla por nombre completo o coincidencia parcial. |
@@ -104,12 +117,12 @@ Para una **regla de supresión de búsqueda**, al deshabilitar la regla se impid
 | Última actualización | La fecha y la hora de la última actualización de la regla. |
 | Habilitado | Control que cambia el estado de la regla. Opciones: Habilitado / Deshabilitado |
 
-## Seleccionar vista de catálogo
+## Vista de catálogo de Select
 
 El selector **[!UICONTROL Catalog view]** de la página Reglas de comercialización hace dos cosas:
 
 1. **Filtra la tabla**: muestra solo las reglas (y sus detalles) que se aplican a la vista de catálogo seleccionada.
-1. **Establece el ámbito de las nuevas reglas**: cuando [crea una regla](add.md), la vista de catálogo seleccionada se usa como ámbito de la regla. Las opciones son *Todas las vistas* o una [vista de catálogo](https://experienceleague.adobe.com/es/docs/commerce/optimizer/setup/catalog-view) específica.
+1. **Establece el ámbito de las nuevas reglas**: cuando [crea una regla](add.md), la vista de catálogo seleccionada se usa como ámbito de la regla. Las opciones son *Todas las vistas* o una [vista de catálogo](https://experienceleague.adobe.com/en/docs/commerce/optimizer/setup/catalog-view) específica.
 
    - **Todas las vistas** - La regla se aplica a todas las vistas del catálogo. El comportamiento de búsqueda y clasificación es el mismo en todas las tiendas que usan el catálogo.
    - **Vista de catálogo**: la regla se aplica solamente a la vista de catálogo seleccionada (por ejemplo, una tienda, región, concesionario o marca). Utilícelo cuando las distintas vistas de catálogo necesiten lógicas de comercialización diferentes.
@@ -124,7 +137,7 @@ Cree reglas por vista de catálogo cuando diferentes tiendas, regiones o marcas 
 - **Varias regiones**: vistas de catálogo por separado para la UE, EE. UU. u otras regiones con reglas de comercialización específicas de la región.
 - **Varias marcas**: cada marca tiene su propia vista de catálogo y usted desea reglas específicas de la marca (por ejemplo, diferentes productos promocionados o de clasificación predeterminada por cada marca).
 
-Los datos de comportamiento que alimentan la [clasificación inteligente](add.md#intelligent-ranking) (como los más vistos, los más comprados y las tendencias) se calculan por vista de catálogo de forma predeterminada. Por lo tanto, las reglas que utilizan la clasificación inteligente reflejan el comportamiento del comprador en la vista de catálogo. Cuando su cuenta tiene un gran número de vistas de catálogo, el sistema puede acumular datos de comportamiento globalmente para mantener el rendimiento; en ese caso, la clasificación puede verse más afectada por las vistas de catálogo de alto tráfico, y la relevancia para las vistas de poco tráfico puede reducirse. Consulte [Límites y límites](https://experienceleague.adobe.com/es/docs/commerce/optimizer/boundaries-limits) para conocer los límites actuales.
+Los datos de comportamiento que alimentan la [clasificación inteligente](add.md#intelligent-ranking) (como los más vistos, los más comprados y las tendencias) se calculan por vista de catálogo de forma predeterminada. Por lo tanto, las reglas que utilizan la clasificación inteligente reflejan el comportamiento del comprador en la vista de catálogo. Cuando su cuenta tiene un gran número de vistas de catálogo, el sistema puede acumular datos de comportamiento globalmente para mantener el rendimiento; en ese caso, la clasificación puede verse más afectada por las vistas de catálogo de alto tráfico, y la relevancia para las vistas de poco tráfico puede reducirse. Consulte [Límites y límites](https://experienceleague.adobe.com/en/docs/commerce/optimizer/boundaries-limits) para conocer los límites actuales.
 
 ### Configuración de una regla por vista de catálogo
 
