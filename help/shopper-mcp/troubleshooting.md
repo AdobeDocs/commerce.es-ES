@@ -4,9 +4,9 @@ description: Resuelva los problemas comunes del servidor de conexión, herramien
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: ce5dee21a44fa9ef4c40256b3b60f0bbbfe24743
+source-git-commit: 8327f2d45cd404f4421e66a48fa8b05d74e328d4
 workflow-type: tm+mt
-source-wordcount: '301'
+source-wordcount: '324'
 ht-degree: 0%
 ---
 
@@ -24,6 +24,7 @@ Utilice estas comprobaciones para resolver problemas comunes con las conexiones 
 | Falta la herramienta Recommendations | Confirme que [!DNL Product Recommendations] está habilitado para el inquilino. |
 | Productos o datos de tienda incorrectos | Compruebe el ID de entorno y los códigos de vista del sitio web, tienda y tienda. |
 | Error de llamada al carro o cierre de compra | Confirme que la implementación es compatible con la herramienta, que los valores de dirección o carro de compras requeridos están presentes y, cuando corresponda, que `X-Magento-Admin-Endpoint` está establecido. |
+| **[!UICONTROL OAuth 2.0 Clients]** o **[!UICONTROL Shopper MCP]** no aparecen en el menú Administración | Conceder los recursos de **[!UICONTROL Agentic Commerce]** al rol del usuario. Las funciones personalizadas no las reciben automáticamente. Consulte [Permisos de administrador](authentication.md#admin-permissions). |
 | Faltan herramientas personalizadas en `tools/list` | Ejecute `php bin/onboard-custom-tools get` para confirmar el registro y `refresh` después de implementar los cambios de la herramienta. Ver [Registrar herramientas personalizadas](custom-tools/register.md). |
 
 Para obtener la lista completa de encabezados, consulte [Conectarse al servidor MCP del comprador](connect.md#headers).
