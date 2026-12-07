@@ -22,7 +22,7 @@ Su catálogo sigue siendo la fuente de la verdad. Revise y apruebe cada sugerenc
 
 >[!NOTE]
 >
->Esta guía describe la parte de Commerce de la integración. Para obtener información general acerca de [!DNL Adobe Brand Visibility], consulte la [[!DNL Adobe Brand Visibility] documentación](https://experienceleague.adobe.com/en/docs/brand-visibility/using/home).
+>Esta guía describe la parte de Commerce de la integración. Para obtener información general acerca de [!DNL Adobe Brand Visibility], consulte la [[!DNL Adobe Brand Visibility] documentación](https://experienceleague.adobe.com/es/docs/brand-visibility/using/home).
 
 
 ![Resumen de la integración](./assets/data-flow-overview.png)
@@ -41,7 +41,7 @@ La integración ofrece dos tipos de optimización. Para obtener más informació
 | --- | --- | --- |
 | Qué cambios | Nombres y descripciones de productos | Una versión de la página de producto orientada a IA con datos de producto estructurados |
 | Quién lo ve | Todos, en cada canal que use su catálogo | Solo agentes de IA. Los compradores no ven cambios en sus páginas. |
-| Cómo se entrega | Escrito en su catálogo (consulte la tabla siguiente) | [Optimizar en Edge](https://experienceleague.adobe.com/en/docs/brand-visibility/using/resources/optimize-at-edge/overview), en el perímetro de la red de entrega de contenido (CDN) |
+| Cómo se entrega | Escrito en su catálogo (consulte la tabla siguiente) | [Optimizar en Edge](https://experienceleague.adobe.com/es/docs/brand-visibility/using/resources/optimize-at-edge/overview), en el perímetro de la red de entrega de contenido (CDN) |
 
 ## Fuentes de catálogo compatibles {#supported-sources}
 
