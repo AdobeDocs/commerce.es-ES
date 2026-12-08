@@ -8,6 +8,12 @@ badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.ad
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,9 +28,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '611'
+source-wordcount: '640'
 ht-degree: 0%
 ---
 # Instalar [!DNL Payment Services]
@@ -33,7 +39,7 @@ Para empezar a utilizar los servicios de pago para [!DNL Adobe Commerce] y [!DNL
 
 >[!INFO]
 >
-> Vea nuestro vídeo [Configurar [!DNL Payment Services] para Adobe Commerce](https://experienceleague.adobe.com/es/docs/commerce-learn/tutorials/admin/adobe-commerce-services/configure-adobe-payment-services) para obtener más información.
+> Vea nuestro vídeo [Configurar [!DNL Payment Services] para Adobe Commerce](https://experienceleague.adobe.com/es/docs/commerce-learn/tutorials/cloud-infrastructure-and-self-hosted/store-administration/adobe-commerce-services/configure-adobe-payment-services) para obtener más información.
 
 Descargar e instalar la extensión [!DNL Payment Services] para [!DNL Adobe Commerce] y [!DNL Magento Open Source] es un paso previo para usar [!DNL Payment Services].
 
@@ -118,6 +124,10 @@ Este método se usa para instalar la extensión [!DNL Payment Services] para una
 >[!NOTE]
 >
 > [!DNL Payment Services] 1.6.1 es compatible con las versiones 7.x de PHP. Sin embargo, es muy recomendable actualizar a la última versión de [!DNL Payment Services].
+
+## Módulos de compatibilidad de Hyvä
+
+Si tu tienda usa Hyvä, consulta [Instalar [!DNL Payment Services] para los temas Hyvä](hyva-themes.md) o [Instalar [!DNL Payment Services] para el cierre de compra Hyvä](hyva-checkout.md) para conocer los requisitos del módulo de compatibilidad y las instrucciones de instalación.
 
 ## Actualización de la extensión
 

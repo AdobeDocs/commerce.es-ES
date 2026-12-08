@@ -7,6 +7,12 @@ redirect_from: https://experienceleague.adobe.com/docs/commerce-merchant-service
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -21,9 +27,9 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '729'
+source-wordcount: '727'
 ht-degree: 0%
 ---
 # Seguridad y cumplimiento
@@ -42,7 +48,7 @@ La industria de tarjetas de pago (PCI) estableció un conjunto de requisitos par
 
 Consulte [Directrices de cumplimiento de PCI](https://experienceleague.adobe.com/es/docs/commerce-admin/start/compliance/payments/compliance-pci){target="_blank"} para obtener más información.
 
-Los comerciantes pueden completar un [cuestionario de autoevaluación (SAQ)](https://www.pcisecuritystandards.org/pci_security/completing_self_assessment){target="_blank"}, que es una herramienta de autovalidación para evaluar la seguridad de los datos del titular de la tarjeta.
+Los comerciantes pueden completar un [cuestionario de autoevaluación (SAQ)](https://www.pcisecuritystandards.org/merchants/){target="_blank"}, que es una herramienta de autovalidación para evaluar la seguridad de los datos del titular de la tarjeta.
 
 ### Campos de tarjeta de crédito
 
@@ -69,7 +75,7 @@ Los pedidos realizados para el comprador por el comerciante o el personal de la 
 >[!MORELIKETHIS]
 >
 > * Consulte [3DS en la configuración](configure-admin.md#3ds) para obtener más información.
-> * Consulte [tarjetas de prueba](https://developer.paypal.com/docs/checkout/advanced/customize/3d-secure/test/) en la documentación para desarrolladores de PayPal para obtener más información sobre tarjetas de crédito específicas para pruebas de 3DS.
+> * Consulte [tarjetas de prueba](https://developer.paypal.com/v5/expanded/3d-secure/test-scenarios) en la documentación para desarrolladores de PayPal para obtener más información sobre tarjetas de crédito específicas para pruebas de 3DS.
 
 ### Bóveda de tarjetas
 

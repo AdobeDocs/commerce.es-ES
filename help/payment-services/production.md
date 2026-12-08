@@ -6,6 +6,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -26,7 +32,7 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '1110'
 ht-degree: 0%
@@ -83,7 +89,7 @@ Payment Services proporciona [**opciones de pago avanzadas** (totalmente admitid
 
    Esta opción está visible si todavía no ha completado la incorporación activa de [!DNL Payment Services].
 
-1. En el modal _Seleccione su país_, seleccione el país desde el cual está operando.
+1. En el modal _Select tu país_, selecciona el país desde el que estás operando.
 
    Servicios de pago proporciona soporte completo para todas las opciones de pago en [cinco países](compatibility.md#compatibility.md#standard-vs-advanced-payment-services-experience) actualmente. Payment Services proporciona la capacidad de Pago y envío exprés (un subconjunto de opciones de pago) para todos los demás países representados en la lista de países.
 
@@ -166,7 +172,7 @@ Obtener su [!DNL Payment Services] _ID de comerciante_:
 
 1. En la barra lateral _Admin_, vaya a **[!UICONTROL Sales]** > **[!UICONTROL Payment Services]**.
 1. En la vista Inicio, haga clic en **[!UICONTROL Settings]**. Ver [Hogar](payments-home.md) para obtener más información.
-1. Seleccione el _ID de comerciante_ necesario y envíelo a su representante de ventas, quien configurará el nivel de precios correcto.
+1. Select proporcionó la _ID de comerciante_ necesaria y la envió a su representante de ventas, quien configurará el nivel de precios correcto.
 
 Consulte [Procesamiento de nivel 2 y nivel 3](levels-card-payment-transactions.md) para obtener más información sobre las transacciones de pago.
 
