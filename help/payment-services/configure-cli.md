@@ -5,10 +5,16 @@ role: Admin, Developer
 level: Intermediate
 exl-id: 265ab1be-fe52-41f3-85cb-addbc2ddfb17
 feature: Payments, Checkout, Configuration, Integration, Paas
-badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/es/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."
+badgePaas: label="Solo PaaS" type="Informative" url="https://experienceleague.adobe.com/en/docs/commerce/user-guides/product-solutions" tooltip="Se aplica solo a proyectos de Adobe Commerce en la nube (infraestructura PaaS administrada por Adobe) y a proyectos locales."
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -28,7 +34,7 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
 source-wordcount: '734'
 ht-degree: 0%
@@ -45,7 +51,7 @@ Para obtener más información sobre los datos utilizados en los informes de [!D
 
 ### Configurar cron en [!DNL Magento Open Source]
 
-Si desea usar un modo de índice `BY SCHEDULE` en [!DNL Magento Open Source], debe configurar cron. Consulte [Configurar y ejecutar cron](https://experienceleague.adobe.com/es/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs).
+Si desea usar un modo de índice `BY SCHEDULE` en [!DNL Magento Open Source], debe configurar cron. Consulte [Configurar y ejecutar cron](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs).
 
 ### Establecer indizadores
 
@@ -69,13 +75,13 @@ bin/magento indexer:set-mode schedule sales_order_data_exporter sales_order_stat
 >
 >Si no especifica ningún indizador en el comando, todos los indizadores se actualizarán con el mismo valor. Si desea cambiar un indizador específico, debe enumerarlo en el comando.
 
-Para obtener más información sobre cómo cambiar manualmente el modo de un indizador, consulte [Configurar indizadores](https://experienceleague.adobe.com/es/docs/commerce-operations/configuration-guide/cli/manage-indexers#configure-indexers){target="_blank"} en la documentación para desarrolladores. Para obtener información sobre cómo cambiarlo en Admin, consulte [Administración de índices](https://experienceleague.adobe.com/es/docs/commerce-admin/systems/tools/index-management#change-the-index-mode){target="_blank"} en la guía del usuario principal.
+Para obtener más información sobre cómo cambiar manualmente el modo de un indizador, consulte [Configurar indizadores](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/manage-indexers#configure-indexers){target="_blank"} en la documentación para desarrolladores. Para obtener información sobre cómo cambiarlo en Admin, consulte [Administración de índices](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/tools/index-management#change-the-index-mode){target="_blank"} en la guía del usuario principal.
 
 ### Reindexación manual de datos
 
-Puede reindexar los datos manualmente, en lugar de esperar a que se produzca automáticamente. Consulte [Reindex](https://experienceleague.adobe.com/es/docs/commerce-operations/configuration-guide/cli/manage-indexers#reindex){target="_blank"} en [Administrar los indizadores](https://experienceleague.adobe.com/es/docs/commerce-operations/configuration-guide/cli/manage-indexers){target="_blank"} para obtener más información.
+Puede reindexar los datos manualmente, en lugar de esperar a que se produzca automáticamente. Consulte [Reindex](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/manage-indexers#reindex){target="_blank"} en [Administrar los indizadores](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/manage-indexers){target="_blank"} para obtener más información.
 
-Cuando se establece el modo `BY SCHEDULE`, el sistema rastrea las entidades cambiadas y el trabajo cron actualiza el índice para ellas en función de una programación establecida. Consulte [Ejecutar cron desde la línea de comandos](https://experienceleague.adobe.com/es/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#config-cli-cron-group-run) en [Configuración y ejecución de cron](https://experienceleague.adobe.com/es/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs)) para obtener información sobre cómo almacenar en déclencheur manualmente la indexación mediante trabajos cron.
+Cuando se establece el modo `BY SCHEDULE`, el sistema rastrea las entidades cambiadas y el trabajo cron actualiza el índice para ellas en función de una programación establecida. Consulte [Ejecutar cron desde la línea de comandos](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs#config-cli-cron-group-run) en [Configuración y ejecución de cron](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/configure-cron-jobs)) para obtener información sobre cómo almacenar en déclencheur manualmente la indexación mediante trabajos cron.
 
 ### Enviar datos reindexados al servicio de pago
 
@@ -109,7 +115,7 @@ Todos los datos necesarios para los informes se envían a [!DNL Payment Services
 bin/magento cron:run --group payment_services_data_export
 ```
 
-Para obtener más información sobre la reindexación y los indexadores, consulte el tema [Administrar los indexadores](https://experienceleague.adobe.com/es/docs/commerce-operations/configuration-guide/cli/manage-indexers) en la documentación para desarrolladores.
+Para obtener más información sobre la reindexación y los indexadores, consulte el tema [Administrar los indexadores](https://experienceleague.adobe.com/en/docs/commerce-operations/configuration-guide/cli/manage-indexers) en la documentación para desarrolladores.
 
 ## Configurar el ámbito mediante CLI
 
@@ -143,7 +149,7 @@ bin/magento cache:clean:payment_services_merchant_scopes
 
 >[!WARNING]
 >
-> La integración con el procesamiento de nivel 2 y nivel 3 con PayPal solo está disponible para comerciantes estadounidenses. Consulta [procesamiento de pagos](https://developer.paypal.com/docs/checkout/advanced/processing/){target=_blank} en la documentación para desarrolladores de PayPal para obtener más información.
+> La integración con el procesamiento de nivel 2 y nivel 3 con PayPal solo está disponible para comerciantes estadounidenses. Consulta [procesamiento de pagos](https://developer.paypal.com/expanded/level2-level3-processing){target=_blank} en la documentación para desarrolladores de PayPal para obtener más información.
 
 Si desea usar datos de procesamiento L2/L3 para [!DNL Payment Services], o si tiene alguna pregunta, póngase en contacto con el administrador de cuentas de [!DNL Payment Services].
 

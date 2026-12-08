@@ -8,6 +8,12 @@ feature: Payments, Checkout, Configuration, Install, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -29,9 +35,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '778'
+source-wordcount: '774'
 ht-degree: 0%
 ---
 # Configuración de la zona protegida de pruebas
@@ -52,8 +58,8 @@ Para completar la incorporación a la zona protegida:
 
       Si creó una cuenta de zona protegida de PayPal durante el proceso de incorporación a la zona protegida de PayPal, debe [restablecer su zona protegida de incorporación](#reset-your-sandbox-account) porque o no puede verificar su correo electrónico.
 
-   1. Seleccione **[!UICONTROL Business]** como tipo de cuenta y haga clic en **[!UICONTROL Create]**.
-   1. En la sección _[!UICONTROL Sandbox Accounts]_, haga clic en los tres puntos de la columna&#x200B;_[!UICONTROL Manage accounts]_ para la cuenta de zona protegida que ha creado.
+   1. Select **[!UICONTROL Business]** como tipo de cuenta y haga clic en **[!UICONTROL Create]**.
+   1. En la sección _[!UICONTROL Sandbox Accounts]_, haga clic en los tres puntos de la columna_[!UICONTROL Manage accounts]_ para la cuenta de zona protegida que ha creado.
    1. Haga clic en **[!UICONTROL View/edit account]**.
 
       ![PayPal - Ver/editar cuenta de zona protegida](assets/onboarding-viewedit-sandbox.png){width="300" zoomable="yes"}
@@ -91,12 +97,12 @@ Si creó una cuenta de zona protegida de PayPal durante el proceso de incorporac
 
 Para restablecer la cuenta de la zona protegida:
 
-1. Haga clic en **[!UICONTROL Reset sandbox]**. [Crear una cuenta de zona protegida empresarial de PayPal](https://developer.paypal.com/docs/api-basics/sandbox/accounts/#create-a-business-sandbox-account).
+1. Haga clic en **[!UICONTROL Reset sandbox]**. [Crear una cuenta de zona protegida empresarial de PayPal](https://developer.paypal.com/sandbox-testing/accounts#create-a-sandbox-account).
 1. Haga clic en **[!UICONTROL Sandbox onboarding]** y complete el siguiente conjunto de pasos.
 
 ## Habilitar número de teléfono de contacto
 
-El número de teléfono de contacto te permite obtener los números de teléfono de contacto que PayPal recopila de tus clientes. PayPal siempre recopila los números de teléfono de contacto de los titulares de cuentas de PayPal para ayudar a confirmar su identidad y ponerse en contacto con ellos para resolver problemas en sus cuentas o para completar sus procesos de cumplimiento. Sin embargo, PayPal desaconseja el uso de números de teléfono de contacto directamente del comerciante porque puede afectar negativamente a las ventas. Consulte la documentación de [PayPal obtiene los números de teléfono de contacto](https://www.sandbox.paypal.com/businessmanage/preferences/website) para obtener más información.
+El número de teléfono de contacto te permite obtener los números de teléfono de contacto que PayPal recopila de tus clientes. PayPal siempre recopila los números de teléfono de contacto de los titulares de cuentas de PayPal para ayudar a confirmar su identidad y ponerse en contacto con ellos para resolver problemas en sus cuentas o para completar sus procesos de cumplimiento. Sin embargo, PayPal desaconseja el uso de números de teléfono de contacto directamente del comerciante porque puede afectar negativamente a las ventas. Consulte la documentación de [PayPal obtiene los números de teléfono de contacto](https://www.sandbox.paypal.com/unifiedsettings/webPreferences) para obtener más información.
 
 Esta característica es `off` de manera predeterminada. Cuando lo habilita, los administradores de tiendas pueden ver los números de teléfono cuando un cliente completa un flujo de cierre de compra con marca fuera de la página de cierre de compra.
 
@@ -118,11 +124,11 @@ Para configurar el país del comprador:
 
 1. Expanda la sección _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
 
-1. En la sección _[!UICONTROL Payment Services]_, expanda la sección&#x200B;_[!UICONTROL General Configuration]_.
+1. En la sección _[!UICONTROL Payment Services]_, expanda la sección_[!UICONTROL General Configuration]_.
 
 1. Establezca **[!UICONTROL Method]** en `Sandbox`.
 
-1. Seleccione el país que desee en la lista desplegable **[!UICONTROL Buyer's country]**.
+1. Select el país que desee del menú desplegable **[!UICONTROL Buyer's country]**.
 
 1. Haga clic en **[!UICONTROL Save Config]** para guardar los cambios.
 

@@ -7,6 +7,12 @@ exl-id: f690ff94-f83d-4525-9d52-1dea25a71060
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -17,9 +23,9 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '690'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # Elementos de línea de [!DNL Payment Services]
@@ -34,7 +40,7 @@ Esta información es útil para el servicio al cliente, la gestión de pedidos y
 
 ## Configurar elementos de línea
 
-Los elementos de línea están habilitados de manera predeterminada para [!DNL Payment Services]. Para configurar:
+[!DNL Payment Services] habilita los elementos de línea de forma predeterminada. Siga estos pasos para establecer su configuración:
 
 1. En la barra lateral _Admin_, vaya a **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 
@@ -42,7 +48,7 @@ Los elementos de línea están habilitados de manera predeterminada para [!DNL P
 
 1. Expanda la sección _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
 
-1. En la sección _[!UICONTROL Payment Services]_, expanda la sección&#x200B;_[!UICONTROL Line Items]_.
+1. En la sección _[!UICONTROL Payment Services]_, expanda la sección_[!UICONTROL Line Items]_.
 
 1. Para **[!UICONTROL Line Items Enabled]**, seleccione `Yes` para habilitar (predeterminado) o `No` para deshabilitar elementos de línea.
 
@@ -60,7 +66,7 @@ Para consultar artículos de línea:
 
 1. Haga clic en **Actividad** > **Todas las transacciones**.
 
-1. Seleccione el pedido deseado y consulte sus artículos de línea:
+1. Select el pedido deseado y vea sus artículos de línea:
 
    > Ejemplo de elementos de línea en la vista del panel del comprador
 
@@ -88,7 +94,7 @@ El objeto `unit_amount` contiene los atributos siguientes:
 
 | Atributo | Tipo de datos | Descripción |
 | --- | --- | --- |
-| `currency_code` | ¡String! | El [código de moneda ISO-4217 de tres caracteres](https://developer.paypal.com/api/rest/reference/currency-codes/) que identifica la moneda. |
+| `currency_code` | ¡String! | El [código de moneda ISO-4217 de tres caracteres](https://developer.paypal.com/api/codes/currency) que identifica la moneda. |
 | `value` | ¡String! | Indica el valor del elemento. `currency_code` determina el número de decimales necesario, si lo hay. |
 
 ### `tax` atributos
@@ -97,7 +103,7 @@ El objeto `tax` contiene los atributos siguientes:
 
 | Atributo | Tipo de datos | Descripción |
 | --- | --- | --- |
-| `currency_code` | ¡String! | El [código de moneda ISO-4217 de tres caracteres](https://developer.paypal.com/api/rest/reference/currency-codes/) que identifica la moneda. |
+| `currency_code` | ¡String! | El [código de moneda ISO-4217 de tres caracteres](https://developer.paypal.com/api/codes/currency) que identifica la moneda. |
 | `value` | ¡String! | Indica el valor del elemento. Depende de cada `currency_code` para el número requerido de decimales. |
 
 ### `upc` atributos
@@ -156,11 +162,11 @@ El objeto `upc` contiene los atributos siguientes:
 
 +++
 
-Consulta [Documentación para desarrolladores de PayPal sobre artículos de línea](https://developer.paypal.com/docs/api/orders/v2/#definition-line_item){target=_blank} para obtener más información sobre estos campos y sus limitaciones.
+Consulta [Documentación para desarrolladores de PayPal sobre artículos de línea](https://developer.paypal.com/api/orders/v2/definitions/line_item){target=_blank} para obtener más información sobre estos campos y sus limitaciones.
 
 ## Administrar elementos de línea
 
-Adobe Commerce [calcula los impuestos en función del importe total de cada fila](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/site-store/taxes/taxes#warning-messages){target=_blank}, lo que puede causar problemas de redondeo si se solicitan varias cantidades del mismo artículo o si se muestran precios que incluyen impuestos en el catálogo. En estos casos, la cantidad total puede dividirse en dos líneas, pero la cantidad equivale al total de artículos pedidos.
+Adobe Commerce [calcula los impuestos en función del importe total de cada fila](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/site-store/taxes/taxes#warning-messages){target=_blank}, lo que puede causar problemas de redondeo si se solicitan varias cantidades del mismo artículo o si se muestran precios que incluyen impuestos en el catálogo. En estos casos, la cantidad total puede dividirse en dos líneas, pero la cantidad equivale al total de artículos pedidos.
 
 > Ejemplo de artículos de línea con problemas de redondeo en la vista del panel de comerciantes
 
@@ -168,9 +174,9 @@ Adobe Commerce [calcula los impuestos en función del importe total de cada fila
 
 +++Cálculo de Adobe Commerce de un problema de redondeo en elementos de línea
 
-Los elementos de línea de [!DNL Payment Services] equilibran este problema de redondeo de modo que el valor de `unit_amount` o `unit_tax` corresponda con el importe total del pedido. Un artículo se puede dividir en dos líneas para resolver este problema de redondeo:
+Los elementos de línea de [!DNL Payment Services] resuelven este problema de redondeo de modo que el valor de `unit_amount` o `unit_tax` corresponda con el importe total del pedido. Un artículo se puede dividir en dos líneas para resolver este problema de redondeo:
 
-* Cuando el problema de redondeo aparece en `unit_amount`, el comerciante debería ver una diferencia en el precio de esta línea adicional.
+* Cuando aparece el problema de redondeo en `unit_amount`, el comerciante ve una diferencia de precio en esta línea adicional.
 * Cuando el problema de redondeo aparece en `unit_tax`, no se observará ninguna diferencia en los elementos de línea individuales porque `tax` no se muestra en la cuadrícula, sino únicamente como un total en la parte inferior.
 
 +++

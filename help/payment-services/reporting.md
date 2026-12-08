@@ -1,6 +1,6 @@
 ---
 title: Informes
-description: Use el informe  [!DNL Payment Services] Transacciones del administrador para revisar las tasas de autorización, los resultados de las transacciones, los códigos de respuesta y las tendencias de Adobe Commerce en implementaciones en la nube, locales y SaaS.
+description: Utilice el informe Transacciones [!DNL Payment Services] del Administrador para revisar las tasas de autorización, los resultados de las transacciones, los códigos de respuesta y las tendencias en Adobe Commerce en implementaciones en la nube, locales y SaaS.
 role: User
 level: Intermediate
 exl-id: dd1d80f9-5983-4181-91aa-971522eb56fa
@@ -8,6 +8,12 @@ TQID: https://experienceleague.adobe.com/G4EOSDBdBepDJG0HyuCcQlq3-megOqpOGzSbEEn
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: ba9e5be9-7de1-4f71-a5d2-baead0e425ee
     internal-label: Security
@@ -30,13 +36,11 @@ topic_v2:
     internal-label: Reporting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: d0d0634283493f61faae94bebb9da1c8bd177e55
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: 1439
+source-wordcount: '1435'
 ht-degree: 0%
-
 ---
-
 # Informes
 
 [!DNL Payment Services] para [!DNL Adobe Commerce] y [!DNL Magento Open Source] le ofrece informes completos para que pueda obtener una visión clara de las transacciones, pedidos y pagos de su tienda.
@@ -59,7 +63,7 @@ Puede descargar el informe Transacciones en formato de archivo .csv para utiliza
 
 La vista Informe de transacciones está disponible en la vista Transacciones de Servicios de pago. Incluye toda la información disponible sobre las transacciones de tu tienda o tiendas.
 
-En la barra lateral _Admin_, vaya a **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**&#x200B;para ver la vista detallada del informe de transacciones tabulares. Desde **[!UICONTROL Home]**, también puede elegir **[!UICONTROL View Report]**&#x200B;en **[!UICONTROL Transactions]**&#x200B;en [!DNL Adobe Commerce as a Cloud Service] y [!DNL Adobe Commerce Optimizer].
+En la barra lateral _Admin_, vaya a **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**para ver la vista detallada del informe de transacciones tabulares. Desde **[!UICONTROL Home]**, también puede elegir **[!UICONTROL View Report]**en **[!UICONTROL Transactions]**en [!DNL Adobe Commerce as a Cloud Service] y [!DNL Adobe Commerce Optimizer].
 
 >[!BEGINTABS]
 
@@ -91,13 +95,13 @@ Puede [descargar transacciones](#download-transactions) en formato de archivo .c
 >
 > El informe de transacciones no incluirá ninguna captura realizada fuera de [!DNL Payment Services].
 
-### Seleccionar fuente de datos
+### Fuente de datos de Select
 
 En la vista Informe de transacciones, puede seleccionar el origen de datos (**[!UICONTROL Live]** o **[!UICONTROL Sandbox]**) cuyos resultados desea ver.
 
 ![Selección de orígenes de datos](assets/datasource.png){width="300" zoomable="yes"}
 
-Si _[!UICONTROL Live]_&#x200B;es el origen de datos seleccionado, puede ver información de informes de las tiendas que usan [!DNL Payment Services] en el modo de producción. Si&#x200B;_[!UICONTROL Sandbox]_ es el origen de datos seleccionado, puede ver la información del informe del modo de espacio aislado.
+Si _[!UICONTROL Live]_es el origen de datos seleccionado, puede ver información de informes de las tiendas que usan [!DNL Payment Services] en el modo de producción. Si_[!UICONTROL Sandbox]_ es el origen de datos seleccionado, puede ver la información del informe del modo de espacio aislado.
 
 Las selecciones de fuentes de datos funcionan de la siguiente manera:
 
@@ -127,14 +131,14 @@ En la vista Informe de transacciones, puede filtrar los resultados de los estado
 
 1. En la barra lateral _Admin_, vaya a **[!UICONTROL Sales]** > **[!UICONTROL [!DNL Payment Services]]** > _[!UICONTROL Transactions]_>**[!UICONTROL View Report]**.
 1. Haga clic en el selector **[!UICONTROL Filter]**.
-1. Cambie las opciones _[!UICONTROL Transaction Result]_&#x200B;para ver los resultados del informe solamente para las transacciones de pedidos seleccionadas.
-1. Cambie las opciones _[!UICONTROL Payment Method]_&#x200B;para ver los resultados del informe para el tipo de pago utilizado para la transacción.
-1. Active las opciones _[!UICONTROL Payment Detail]_&#x200B;para ver información adicional sobre el tipo de pago utilizado, cuando esté disponible.
+1. Cambie las opciones _[!UICONTROL Transaction Result]_para ver los resultados del informe solamente para las transacciones de pedidos seleccionadas.
+1. Cambie las opciones _[!UICONTROL Payment Method]_para ver los resultados del informe para el tipo de pago utilizado para la transacción.
+1. Active las opciones _[!UICONTROL Payment Detail]_para ver información adicional sobre el tipo de pago utilizado, cuando esté disponible.
 1. Escriba _Importe mínimo de pedido_ o _Importe máximo de pedido_ para ver los resultados del informe dentro de ese intervalo de importe de pedido.
-1. Escriba un _[!UICONTROL Order ID]_&#x200B;para buscar una transacción específica.
-1. Introduce _[!UICONTROL Card Last Four]_&#x200B;para buscar una tarjeta de crédito o débito específica.
-1. Escriba un _[!UICONTROL Customer ID]_&#x200B;para mostrar todas las transacciones de un cliente específico.
-1. Escriba _[!UICONTROL Customer Email]_&#x200B;para filtrar las transacciones de ese correo electrónico.
+1. Escriba un _[!UICONTROL Order ID]_para buscar una transacción específica.
+1. Introduce _[!UICONTROL Card Last Four]_para buscar una tarjeta de crédito o débito específica.
+1. Escriba un _[!UICONTROL Customer ID]_para mostrar todas las transacciones de un cliente específico.
+1. Escriba _[!UICONTROL Customer Email]_para filtrar las transacciones de ese correo electrónico.
 1. Haga clic en **[!UICONTROL Hide filters]** para ocultar el filtro.
 
 ### Mostrar y ocultar columnas
@@ -149,7 +153,7 @@ El informe Transacciones muestra todas las columnas de información disponibles 
 
 ### Actualización de datos del informe
 
-La vista Informe de transacciones muestra una marca de tiempo _[!UICONTROL Last updated]_&#x200B;que indica la última vez que se actualizó la información del informe. De forma predeterminada, los datos del informe de transacciones se actualizan automáticamente cada tres horas.
+La vista Informe de transacciones muestra una marca de tiempo _[!UICONTROL Last updated]_que indica la última vez que se actualizó la información del informe. De forma predeterminada, los datos del informe de transacciones se actualizan automáticamente cada tres horas.
 
 También puede forzar manualmente una actualización de los datos del informe para ver la información del informe más actualizada.
 
@@ -174,17 +178,17 @@ Los informes de transacciones incluyen la siguiente información.
 
 | Columna | Descripción |
 | ------------ | -------------------- |
-| [!UICONTROL Order ID] | ID de pedido de Commerce (contiene solo valores para transacciones correctas y está vacío para transacciones rechazadas)<br> <br>Para ver [información de pedido](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"} relacionada, haga clic en el identificador. |
+| [!UICONTROL Order ID] | ID de pedido de Commerce (contiene solo valores para transacciones correctas y está vacío para transacciones rechazadas)<br> <br>Para ver [información de pedido](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/orders/orders){target="_blank"} relacionada, haga clic en el identificador. |
 | [!UICONTROL PayPal Transaction ID] | ID de transacción proporcionado por el proveedor de pagos; contiene solo valores para las transacciones correctas y contiene un guión para las transacciones rechazadas. Puedes hacer clic en este identificador para acceder a la página de detalles de la transacción de PayPal. |
-| [!UICONTROL Customer ID] | ID de cliente de Commerce de un pedido <br> <br>Vea el tema [información del cliente](https://experienceleague.adobe.com/es/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"} para obtener más información. |
+| [!UICONTROL Customer ID] | ID de cliente de Commerce de un pedido <br> <br>Vea el tema [información del cliente](https://experienceleague.adobe.com/en/docs/commerce-admin/customers/customer-accounts/account-create){target="_blank"} para obtener más información. |
 | [!UICONTROL Transaction Date] | Marca de fecha y hora de transacción |
-| [!UICONTROL Payment Method] | Tipo de pago utilizado para la transacción con información sobre la marca y el tipo de tarjeta. Consulte [tipos de tarjeta](https://developer.paypal.com/docs/api/orders/v2/#definition-card_type) para obtener más información; disponible para las versiones 1.6.0 y posteriores de Payment Services |
+| [!UICONTROL Payment Method] | Tipo de pago utilizado para la transacción con información sobre la marca y el tipo de tarjeta. Consulte [tipos de tarjeta](https://developer.paypal.com/api/orders/v2/definitions/card_type) para obtener más información; disponible para las versiones 1.6.0 y posteriores de Payment Services |
 | [!UICONTROL Payment Detail] | Proporciona información adicional sobre el tipo de pago utilizado para la transacción, cuando está disponible. |
 | [!UICONTROL Card Last Four] | Últimos cuatro dígitos de las tarjetas de crédito o débito utilizadas para la transacción |
 | [!UICONTROL Result] | El resultado de la transacción—*[!UICONTROL OK]* (transacción correcta), *[!UICONTROL Rejected by Payment Provider]* (rechazado por PayPal), *[!UICONTROL Rejected by Bank]* (rechazado por el banco que emitió la tarjeta) |
-| [!UICONTROL Response Code] | Código de error que proporciona un motivo de rechazo del proveedor de pagos o del banco; consulte la lista de posibles códigos de respuesta y descripciones para [`Rejected by Bank` estado](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response) y [`Rejected by Payment Provider` estado](https://developer.paypal.com/api/rest/reference/orders/v2/errors/). |
-| [!UICONTROL AVS Code] | Código de servicio de verificación de direcciones; la información de respuesta del procesador para las solicitudes de pago. Vea [lista de posibles códigos y descripciones](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response) para obtener más información. |
-| [!UICONTROL CVV Code] | Código de valor de verificación de tarjeta para tarjetas de crédito y débito; consulte [lista de códigos y descripciones posibles](https://developer.paypal.com/docs/api/orders/v2/#definition-processor_response) para obtener más información. |
+| [!UICONTROL Response Code] | Código de error que proporciona un motivo de rechazo del proveedor de pagos o del banco; consulte la lista de posibles códigos de respuesta y descripciones para [`Rejected by Bank` estado](https://developer.paypal.com/api/orders/v2/definitions/processor_response) y [`Rejected by Payment Provider` estado](https://developer.paypal.com/api/orders/v2/error-messages). |
+| [!UICONTROL AVS Code] | Código de servicio de verificación de direcciones; la información de respuesta del procesador para las solicitudes de pago. Vea [lista de posibles códigos y descripciones](https://developer.paypal.com/api/orders/v2/definitions/processor_response) para obtener más información. |
+| [!UICONTROL CVV Code] | Código de valor de verificación de tarjeta para tarjetas de crédito y débito; consulte [lista de códigos y descripciones posibles](https://developer.paypal.com/api/orders/v2/definitions/processor_response) para obtener más información. |
 | [!UICONTROL Amount] | Importe del pedido de la transacción |
 | [!UICONTROL Currency] | Divisa utilizada para el pedido en la transacción |
 | [!UICONTROL Type] | [Acción de pago](../payment-services/production.md#set-payment-services-as-payment-method) para la transacción—`Authorize` o `Authorize and Capture` |

@@ -6,6 +6,12 @@ feature: Payments, Checkout, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,7 +28,7 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '578'
 ht-degree: 0%
@@ -49,7 +55,7 @@ Los clientes que iniciaron sesión pueden proteger un método de pago en el pane
 
 1. Vaya a **[!UICONTROL Stored Payment Methods]** en el panel de navegación izquierdo para ver todos sus métodos de pago almacenados.
 
-   Consulte [Métodos de pago almacenados](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/payments/stored-payment-methods) para obtener más información.
+   Consulte [Métodos de pago almacenados](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/payments/stored-payment-methods) para obtener más información.
 
 1. El cliente hace clic en **[!UICONTROL Add New Card]** para almacenar una tarjeta nueva.
 
@@ -90,10 +96,10 @@ Solo puede utilizar tarjetas abovedadas en el administrador si el cliente tiene 
 
 Para crear un pedido en Admin para un cliente con su tarjeta de crédito:
 
-1. [Crear un pedido y agregar productos](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order).
-1. En _[!UICONTROL Payment & Shipping Information]_, seleccione **[!UICONTROL Stored Cards]**&#x200B;como método de pago.
-1. Seleccione el método de pago de tarjeta de crédito abovedado que desee.
-1. Después de completar cualquier otro paso necesario para el pedido, [envíelo](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order?lang=en#step-3%3A-submit-the-order).
+1. [Crear un pedido y agregar productos](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order).
+1. En _[!UICONTROL Payment & Shipping Information]_, seleccione **[!UICONTROL Stored Cards]**como método de pago.
+1. Select el método de pago con tarjeta de crédito abovedada deseado.
+1. Después de completar cualquier otro paso necesario para el pedido, [envíelo](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/point-of-purchase/assist/customer-account-create-order?lang=en#step-3%3A-submit-the-order).
 
    ![Usar tarjeta de crédito abovedada en el administrador para el cliente](assets/admin-vaultedcard.png){width="600" zoomable="yes"}
 

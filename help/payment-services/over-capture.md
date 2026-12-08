@@ -4,7 +4,16 @@ description: Obtenga información sobre los requisitos de captura excesiva y la 
 role: Admin, User
 level: Intermediate
 feature: Payments, Paas
-source-git-commit: d2bcc58f34af50f26d4a4f082e5b3fc30089ab58
+product_v2:
+  - id: eadea719-cf89-469b-a6fd-a236a7138047
+    internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
+source-git-commit: 5b127d6721f1ff8c81faf6224650fe1aa52da01a
 workflow-type: tm+mt
 source-wordcount: '550'
 ht-degree: 0%
@@ -17,7 +26,7 @@ PayPal determina el límite de captura en exceso de cada cuenta de comerciante. 
 
 >[!NOTE]
 >
->En este tema se describe la captura excesiva en la extensión [!DNL Payment Services]. Para [!DNL Adobe Commerce as a Cloud Service], consulte [Cantidades de captura personalizadas](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts) para conocer los requisitos de disponibilidad y habilitación por separado.
+>En este tema se describe la captura excesiva en la extensión [!DNL Payment Services]. Para [!DNL Adobe Commerce as a Cloud Service], consulte [Cantidades de captura personalizadas](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#custom-capture-amounts) para conocer los requisitos de disponibilidad y habilitación por separado.
 
 ## Requisitos previos
 
@@ -33,22 +42,22 @@ Antes de habilitar la captura excesiva:
 
 1. En la barra lateral _Admin_, vaya a **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**.
 1. En el panel izquierdo, expanda **[!UICONTROL Sales]** y elija **[!UICONTROL Payment Methods]**.
-1. Seleccione el sitio web que desea configurar mediante el selector de ámbito de tienda.
+1. Select el sitio web para configurar mediante el selector de ámbito de tienda.
 1. Expanda la sección _[!UICONTROL FEATURED ADOBE PAYMENT SOLUTION]_.
-1. En la sección _[!UICONTROL Payment Services]_, expanda la sección&#x200B;_[!UICONTROL General Configuration]_.
+1. En la sección _[!UICONTROL Payment Services]_, expanda la sección_[!UICONTROL General Configuration]_.
 1. Establezca **[!UICONTROL Over Capture Enabled]** en `Yes`.
 1. Haga clic en **[!UICONTROL Save Config]** para guardar los cambios.
 1. Vaya a **[!UICONTROL System]** > **[!UICONTROL Cache Management]** y, a continuación, haga clic en **[!UICONTROL Flush Cache]** para actualizar todas las cachés no válidas.
 
 ## Capturar un pago autorizado
 
-La captura excesiva se produce durante la facturación en el administrador. La cantidad de captura solicitada debe estar dentro del límite aprobado por PayPal para tu cuenta de comerciante. Ver [Crear una factura](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice) para el flujo de trabajo de facturación estándar.
+La captura excesiva se produce durante la facturación en el administrador. La cantidad de captura solicitada debe estar dentro del límite aprobado por PayPal para tu cuenta de comerciante. Ver [Crear una factura](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice) para el flujo de trabajo de facturación estándar.
 
 1. En la barra lateral _Admin_, vaya a **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
 1. Abra un pedido con un pago autorizado que aún no se haya capturado.
 1. Haga clic en **[!UICONTROL Invoice]**.
 1. En el campo Cantidad de captura personalizada, introduzca la cantidad total que desea capturar. Por ejemplo, si la cantidad autorizada es USD 100 y el cargo final acordado es USD 110, escriba `110`, no `10`. El importe solicitado debe estar dentro del límite aprobado por PayPal.
-1. Seleccione la captura en línea de la factura para solicitar el pago a través del proveedor de pagos.
+1. Select captura en línea de la factura para solicitar el pago a través del proveedor de pagos.
 1. Revise la factura y haga clic en **[!UICONTROL Submit Invoice]**.
 
 ### Capturar mediante la API de facturas

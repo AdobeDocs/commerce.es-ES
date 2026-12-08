@@ -6,6 +6,12 @@ feature: Payments, Checkout, Paas, Saas
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
+  - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
+    internal-label: Commerce as a Cloud Service
+  - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
+    internal-label: Commerce on Cloud
+  - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
+    internal-label: Commerce on Prem
 feature_v2:
   - id: 3dcbfa9e-51f8-569c-a0e4-7f59098f730f
     internal-label: Payments
@@ -22,9 +28,9 @@ role_v2:
     internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: b3ce7cadce74310cef2b7253b965eccb4a17107d
+source-git-commit: 20ab5fb7258af593b0c8c6822b36eb4dcb693c62
 workflow-type: tm+mt
-source-wordcount: '806'
+source-wordcount: '801'
 ht-degree: 0%
 ---
 # Probar y validar
@@ -36,23 +42,27 @@ Antes de exponer [!DNL Payment Services] para [!DNL Adobe Commerce] y [!DNL Mage
 Probar [!DNL Payment Services] en un entorno de espacio aislado es un paso de validación importante, aunque sea un entorno simulado conectado únicamente al espacio aislado de PayPal, no a bancos y comerciantes reales.
 
 1. Completa un pago y envío correcto desde tu tienda, ya sea con [Campos de tarjeta de crédito](payments-options.md#credit-card-fields) o cualquiera de los [botones de pago de PayPal](payments-options.md#paypal-payment-buttons). Ver [Credenciales de prueba](#testing-credentials) para obtener más información acerca del uso de tarjetas de crédito falsas para realizar pruebas.
-1. Capture (cuando su acción de pago esté [establecida en `Authorize and Capture`](production.md#set-payment-services-as-payment-method)), [reembolso](refunds.md) o [anule](voids.md) el pedido que acaba de completar. También puede [crear una factura](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"} para un pedido si la acción de pago está establecida en `Authorize` en lugar de en `Authorize and Capture`.
+1. Captura (cuando tu acción de pago esté [establecida en `Authorize and Capture`](production.md#set-payment-services-as-payment-method)), [reembolso](refunds.md) o [anula](voids.md) el pedido completado.
+
+También puede [crear una factura](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"} para un pedido, si la acción de pago está establecida en `Authorize` en lugar de en `Authorize and Capture`.
+
 1. En un plazo de 24 a 48 horas, consulta la transacción y otra información en el [informe de pagos](payouts.md).
+
 1. Ver los detalles del pedido en el [informe de estado de pago del pedido](order-payment-status.md).
 
 ### Prueba en entornos de desarrollo local
 
-La prueba de los métodos de pago PayPal, PayAfter y Venmo en entornos de desarrollo local requiere que su entorno sea accesible desde Internet. Estos métodos de pago utilizan una [devolución de llamada de envío del lado del servidor](https://developer.paypal.com/docs/multiparty/checkout/standard/customize/shipping-module/) que requiere que PayPal se comunique con su instancia de Commerce para recuperar las opciones de envío y calcular los totales.
+La prueba de los métodos de pago PayPal, PayAfter y Venmo en entornos de desarrollo local requiere que su entorno sea accesible desde Internet. Estos métodos de pago utilizan una [devolución de llamada de envío del lado del servidor](https://developer.paypal.com/platforms/checkout/standard/customize/shipping-module) que requiere que PayPal se comunique con su instancia de Commerce para recuperar las opciones de envío y calcular los totales.
 
 >[!INFO]
 >
->Sin una URL accesible por Internet, la llamada de retorno de envío no puede funcionar, lo que resulta en un flujo de cierre de compra diferente al de producción. Realice siempre pruebas con una dirección URL accesible para garantizar resultados precisos.
+>Para garantizar resultados precisos, realice siempre pruebas con una dirección URL accesible. Si no utiliza una dirección URL accesible por Internet, la llamada de retorno de envío no puede funcionar, lo que resulta en un flujo de cierre de compra diferente al de producción.
 
 Para exponer su entorno local:
 
 1. Use un servicio de túnel como [ngrok](https://ngrok.com/) para crear una dirección URL de acceso público para su entorno local.
 
-1. Actualice la configuración de la URL base de Commerce para que coincida con la URL de ngrok:
+1. Para que coincida con la URL de ngrok, actualice la configuración de la URL base de Commerce:
 
    ```bash
    bin/magento config:set web/unsecure/base_url https://your-ngrok-url.ngrok.io/
@@ -75,18 +85,18 @@ Para el desarrollo local, su entorno debe cumplir los siguientes requisitos:
 * **De acceso público**, Apple debe poder llegar a su dominio desde Internet.
 * **Protocolo HTTPS**, Apple Pay solo funciona en conexiones seguras.
 
-El uso de un servicio de túnel como [ngrok](https://ngrok.com/) satisface ambos requisitos. Después de configurar ngrok como se describió anteriormente, [registre su dominio de zona protegida](https://developer.paypal.com/docs/checkout/apm/apple-pay/#link-registeryoursandboxdomains) con PayPal mediante la dirección URL **ngrok**.
+El uso de un servicio de túnel como [ngrok](https://ngrok.com/) satisface ambos requisitos. Después de configurar ngrok como se describió anteriormente, [registre su dominio de zona protegida](https://developer.paypal.com/v5/apple-pay/integrate#register-your-sandbox-domains) con PayPal mediante la dirección URL **ngrok**.
 
 ### Credenciales de prueba
 
 Al probar y validar su zona protegida debe utilizar números de tarjeta de crédito falsos, para que no esté creando cargos reales en una cuenta de tarjeta de crédito existente.
 
-Use el generador de tarjetas de crédito de PayPal para [generar información aleatoria sobre tarjetas de crédito](https://www.paypal.com/us/smarthelp/article/where-can-i-find-test-credit-card-numbers-ts2157) para realizar pruebas.
+Use el generador de tarjetas de crédito de PayPal para [generar información aleatoria sobre tarjetas de crédito](https://developer.paypal.com/credit-card-number-generator) para realizar pruebas.
 
 Para probar Apple Pay en modo de zona protegida:
 
 * Cree una cuenta de [probador de zona protegida de Apple](https://developer.apple.com/apple-pay/sandbox-testing/#create-a-sandbox-tester-account) con información falsa de tarjetas de crédito y facturación.
-* [Registre los dominios de su zona protegida](https://developer.paypal.com/docs/checkout/apm/apple-pay/#link-registeryoursandboxdomains).
+* [Registre los dominios de su zona protegida](https://developer.paypal.com/v5/apple-pay/integrate#register-your-sandbox-domains).
 
 >[!NOTE]
 >
@@ -94,17 +104,17 @@ Para probar Apple Pay en modo de zona protegida:
 
 ## Prueba en producción
 
-Se recomienda encarecidamente probar [!DNL Payment Services] en producción, con tarjetas de crédito reales y bancos, antes de exponer esta funcionalidad a los compradores. Aunque es importante probar [!DNL Payment Services] en una zona protegida, probar en producción es el método más sencillo para garantizar que [!DNL Payment Services] funcione según lo esperado.
+Se recomienda encarecidamente probar [!DNL Payment Services] en producción con tarjetas de crédito y bancos reales antes de exponer esta funcionalidad a los compradores. Aunque es importante probar [!DNL Payment Services] en una zona protegida, probar en producción es el método más confiable para garantizar que [!DNL Payment Services] funcione según lo esperado.
 
-Puede probar [!DNL Payment Services] en producción de una de las dos maneras siguientes:
+Puede probar [!DNL Payment Services] en producción mediante cualquiera de los siguientes métodos:
 
-* Elija un momento en el que sepa que los compradores no realizarán ningún pedido.
+* Elija un momento en el que sepa que los compradores no realizan pedidos.
 * Utilice una tienda web a la que los compradores no puedan acceder temporalmente, pero a la que usted pueda acceder para realizar pruebas.
 
 Complete sus pruebas de producción con tarjetas de crédito reales y cuentas de PayPal, probando todo el ciclo de vida de un pago, incluyendo la captura y el reembolso. Completar todo el flujo de pago y pago durante la prueba te ofrece una idea más clara de cómo funcionará tu funcionalidad de [!DNL Payment Services] cuando la usen los compradores activos.
 
-También debe verificar que la información que aparece en los extractos bancarios para los métodos de pago que utiliza en las pruebas de producción es correcta y esperada (incluida la descripción de su negocio).
+Asegúrese de verificar que la información que aparece en los extractos bancarios para los métodos de pago que utiliza en las pruebas de producción es correcta y esperada (incluida la descripción de su negocio).
 
 ### Prueba de Apple Pay en producción
 
-Para probar Apple Pay en el modo de producción, debes [registrar tus dominios de producción](https://developer.paypal.com/docs/checkout/apm/apple-pay/#register-your-live-domain).
+Para probar Apple Pay en el modo de producción, debes [registrar tus dominios de producción](https://developer.paypal.com/v5/apple-pay/integrate#register-your-live-domain-on-paypal).
