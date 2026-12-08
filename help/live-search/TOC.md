@@ -48,4 +48,4 @@ ht-degree: 7%
   - [Configuración](settings.md)
   - [Búsqueda semántica](semantic-search.md)
 - [Documentación para desarrolladores de eventos de tienda](developer-documentation.md)
-- [Volver al inicio de servicios de Commerce](https://experienceleague.adobe.com/en/docs/commerce/user-guides/home)
+- [Volver al inicio de servicios de Commerce](https://experienceleague.adobe.com/es/docs/commerce/user-guides/home)
