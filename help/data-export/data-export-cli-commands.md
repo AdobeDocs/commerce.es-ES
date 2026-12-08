@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: a473907b3ccb585c862f395021501b5215b7be8d
+source-git-commit: 69371fbfb89e5ac26d4d75275df4ec5fb511b828
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '833'
 ht-degree: 0%
 ---
 # Sincronizar fuentes mediante la CLI de Commerce
@@ -151,6 +151,12 @@ bin/magento saas:resync --feed products --cleanup-feed
 ## `--continue-resync`
 
 Reanuda una operación de resincronización interrumpida. Solo se admite para las fuentes `products`, `productAttributes` y `productOverrides`.
+
+El comando no tiene punto de comprobación. Continúa después del ID de entidad más alto ya presente en la tabla de fuentes, por lo que solo es fiable en un caso limitado.
+
+>[!WARNING]
+>
+>Esta opción está pensada para la resincronización inicial, cuando no se producen actualizaciones de entidad en segundo plano (por ejemplo, mediante trabajos cron). Se añade una entidad actualizada con un ID mayor a la tabla de fuentes y el comando omite todas las entidades no sincronizadas por debajo de ese ID. En otros casos, vuelva a ejecutar una resincronización completa.
 
 **Ejemplo:**
 
