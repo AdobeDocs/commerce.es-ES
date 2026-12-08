@@ -44,7 +44,7 @@ Probar [!DNL Payment Services] en un entorno de espacio aislado es un paso de va
 1. Completa un pago y envío correcto desde tu tienda, ya sea con [Campos de tarjeta de crédito](payments-options.md#credit-card-fields) o cualquiera de los [botones de pago de PayPal](payments-options.md#paypal-payment-buttons). Ver [Credenciales de prueba](#testing-credentials) para obtener más información acerca del uso de tarjetas de crédito falsas para realizar pruebas.
 1. Captura (cuando tu acción de pago esté [establecida en `Authorize and Capture`](production.md#set-payment-services-as-payment-method)), [reembolso](refunds.md) o [anula](voids.md) el pedido completado.
 
-También puede [crear una factura](https://experienceleague.adobe.com/en/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"} para un pedido, si la acción de pago está establecida en `Authorize` en lugar de en `Authorize and Capture`.
+También puede [crear una factura](https://experienceleague.adobe.com/es/docs/commerce-admin/stores-sales/order-management/invoices#create-an-invoice){target="_blank"} para un pedido, si la acción de pago está establecida en `Authorize` en lugar de en `Authorize and Capture`.
 
 1. En un plazo de 24 a 48 horas, consulta la transacción y otra información en el [informe de pagos](payouts.md).
 
