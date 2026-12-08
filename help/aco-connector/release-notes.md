@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Reporting
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 4f45ba5b177dfb826c49ae3ddc41cb453c6bb93b
+source-git-commit: d5196ad9e89d07f203b04e5a376c57ba7b18ce77
 workflow-type: tm+mt
-source-wordcount: '647'
+source-wordcount: '672'
 ht-degree: 0%
 ---
 # Notas de la versión de Adobe Commerce Optimizer Connector
@@ -52,6 +52,12 @@ Estas notas de la versión describen todas las versiones para [!DNL Adobe Commer
 ![Problema conocido](../assets/bug.svg) Problemas conocidos
 
 ## Versiones de 2026
+
+### Versión 1.2.2
+
+_4 de diciembre de 2026_
+
+![Corrección](../assets/fix.svg) **Se mejoró la validación de URL para las solicitudes de API.** Esta corrección reduce el riesgo de que las credenciales estén expuestas a destinos no deseados. <!--MDEE-1495-->
 
 ### Versión 1.2.1
 

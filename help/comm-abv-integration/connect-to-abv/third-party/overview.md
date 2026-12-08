@@ -3,9 +3,9 @@ title: Funcionamiento de la integración de Commerce de terceros
 description: Descubra cómo un catálogo de comercio de terceros se conecta a [!DNL Adobe Brand Visibility] a través de [!DNL Adobe Commerce Optimizer], desde la ingesta hasta la sincronización.
 role: Admin, User, Developer
 recommendations: noCatalog
-source-git-commit: 512a368e915faf181ec6d40fecc43a8564d6cde3
+source-git-commit: 0eda6a850438207767f280787a4295806f946405
 workflow-type: tm+mt
-source-wordcount: '877'
+source-wordcount: '969'
 ht-degree: 1%
 ---
 # Funcionamiento de la integración comercial de terceros
@@ -15,6 +15,21 @@ Los comerciantes de plataformas como [!DNL Salesforce B2C Commerce], [!DNL SAP C
 >[!NOTE]
 >
 >Esta capacidad está disponible con [!DNL Adobe Commerce Optimizer] y sin encabezado [!DNL Adobe Commerce Optimizer]. Esta guía usa [!DNL Adobe Commerce Optimizer] para hacer referencia a ambos.
+
+## Flujo de datos {#data-flow}
+
+La siguiente imagen muestra cómo se envía un catálogo de comercio de terceros a [!DNL Adobe Brand Visibility] mediante [!DNL Adobe Commerce Optimizer].
+
+![Información general sobre la integración de terceros](../../assets/abv-integration-overview.png)
+
+| Dirección | Qué se mueve |
+| --- | --- |
+| **Catálogo externo a[!DNL Adobe Brand Visibility]** | El catálogo conectado proporciona datos de productos y direcciones URL que [!DNL Adobe Brand Visibility] usa para generar oportunidades y sugerencias. |
+| **[!DNL Adobe Brand Visibility]al catálogo y tienda** | El enriquecimiento del catálogo aprobado se escribe tal como se describe en [Fuentes de catálogo compatibles](../../overview.md#supported-catalog-sources). El enriquecimiento de PDP aprobado se entrega a los agentes de IA en la tienda a través de Optimizar en Edge. |
+
+En el siguiente vídeo se muestra la integración entre Adobe Brand Visibility y Adobe Commerce Optimizer mediante una tienda de Salesforce Commerce Cloud.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509186?captions=spa)
 
 ## Ventajas {#benefits}
 
