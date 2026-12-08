@@ -1,6 +1,6 @@
 ---
 title: Sincronización de datos con exportación de datos SaaS
-description: Descubra cómo  [!DNL SaaS Data Export] recopila y sincroniza datos entre instancias de Adobe Commerce y servicios de Commerce conectados.
+description: Descubra cómo [!DNL SaaS Data Export] recopila y sincroniza datos entre instancias de Adobe Commerce y servicios de Commerce conectados.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 2ca7c92a-fb52-4055-ae16-11e99b38d161
@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Data management
 source-git-commit: c09c161ca293b14918bd1ea3248978c12190584c
 workflow-type: tm+mt
-source-wordcount: 921
+source-wordcount: '922'
 ht-degree: 0%
-
 ---
-
 # Sincronización de datos con exportación de datos SaaS
 
 Al instalar un servicio [!DNL Adobe Commerce] que requiere exportación de datos, como Servicio de catálogo, Live Search o Recomendaciones de productos, se instala una colección de módulos de exportación de datos SaaS para administrar la recopilación de datos y el proceso de sincronización.
@@ -54,7 +52,7 @@ El diagrama siguiente muestra el flujo de exportación de datos SaaS.
 
 Cuando los datos del catálogo cambian en [!DNL Adobe Commerce], la sincronización pasa por estas fases.
 
-1. **Detección de cambios de entidad**: el sistema Mview de Magento detecta cambios de fila en las tablas de base de datos suscritas (por ejemplo, `catalog_product_entity`) y escribe entradas en una tabla changelog.
+1. **Detección de cambios de entidad**: el sistema Mview de Magento detecta cambios de fila en tablas de base de datos suscritas (por ejemplo, `catalog_product_entity`) y escribe entradas en una tabla changelog.
 1. **Indexación de fuentes**: el indizador de fuentes lee el registro de cambios, carga los datos de entidad de las tablas de origen y ensambla los elementos de fuente.
 1. **Recopilación y transformación de datos**: los proveedores registrados en el esquema de fuentes [`et_schema.xml`](extensibility-and-customizations.md#feed-schema-overview) recopilan datos de campo.
 1. **Anulación de duplicación de hash**: se calcula un hash de contenido para cada elemento de fuente. Los elementos cuyo hash no ha cambiado desde la última exportación se omiten, por lo que solo se transmiten los datos modificados.
@@ -99,7 +97,7 @@ Después de conectar una instancia de Adobe Commerce al servicio de Commerce, re
 Con la sincronización parcial, la exportación de datos de SaaS envía automáticamente actualizaciones desde la aplicación de Commerce, como cambios de nombre de producto o actualizaciones de precios, a los servicios de comercio conectados.
 Para que funcione la sincronización parcial, la aplicación de Commerce requiere la siguiente configuración:
 
-- [La programación de tareas se habilita mediante trabajos cron](https://experienceleague.adobe.com/es/docs/commerce-operations/installation-guide/next-steps/configuration)
+- [La programación de tareas se habilita mediante trabajos cron](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/next-steps/configuration)
 - Todos los indexadores de exportación de datos SaaS están configurados en el modo `Update by Schedule`.
 
 ### Reintentar sincronización de elementos con errores {#retry-failed-items-sync}
@@ -132,7 +130,7 @@ Los elementos de fuente se envían como lotes JSON autenticados comprimidos en G
 
 Además de los errores de nivel HTTP, los errores de nivel de aplicación, como los errores de procesamiento local o las interrupciones de red, también están programados para su reintento automático por parte de los `*_resend_failed_items` trabajos cron.
 
-Monitorice el estado de cada fuente desde la página [[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/es/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) en el administrador de Commerce.
+Monitorice el estado de cada fuente desde la página [[!UICONTROL Data Feed Sync Status]](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/data-transfer/data-sync/data-feed-sync-status) en el administrador de Commerce.
 
 >[!MORELIKETHIS]
 >
