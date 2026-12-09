@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 127067a1ef47c7d9e51c5792e03b568dd818fe8e
+source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
 workflow-type: tm+mt
-source-wordcount: '2361'
+source-wordcount: '2389'
 ht-degree: 0%
 ---
 # Configuración de Live Search
@@ -36,6 +36,8 @@ Para asegurarse de que cada área funcional del espacio de trabajo contiene los 
 
 1. Luma: la recopilación de datos está disponible de forma predeterminada.
 1. Sin encabezado: la recopilación de datos debe configurarse manualmente, según la implementación de la tienda.
+
+Para obtener una introducción a los recursos vinculados para desarrolladores, consulte [Adobe Commerce Storefront Events Guide](./developer-documentation.md) en la documentación de Adobe Developer. Esta guía explica los eventos de tienda, la colección de eventos y la configuración.
 
 Para obtener más información sobre los eventos necesarios que debe agregar para una tienda sin encabezado, consulte la siguiente documentación:
 
@@ -70,8 +72,8 @@ Para generar resultados de alto nivel de segmentación, revise el conjunto de at
 Para permitir que se puedan buscar los atributos, complete los siguientes pasos:
 
 1. En el Administrador, vaya a **Tiendas** > *Atributo* > **Producto**.
-1. Seleccione el atributo en el que desea que se puedan realizar búsquedas, como `color`.
-1. Seleccione **Propiedades de tienda** y establezca **Usar en búsqueda** en `yes`.
+1. Select el atributo en el que desea poder realizar búsquedas, como `color`.
+1. Select **Propiedades de tienda** y estableció **Usar en búsqueda** en `yes`.
 
 [!DNL Live Search] también respeta el [peso](https://experienceleague.adobe.com/es/docs/commerce-admin/catalog/catalog/search/search-results#weighted-search) de un atributo de producto, tal como se establece en Adobe Commerce. Los atributos con un peso mayor aparecen más arriba en los resultados de búsqueda.
 

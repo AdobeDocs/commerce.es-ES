@@ -61,9 +61,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 51684cdeb0f1e9f82c3dc5eee935510ddcf169f1
+source-git-commit: e3aef9c6f07c6ebda67dbadd8f7f5e202b8537fe
 workflow-type: tm+mt
-source-wordcount: '11751'
+source-wordcount: '11715'
 ht-degree: 0%
 ---
 # Notas de la versión
@@ -84,24 +84,24 @@ Obtenga más información en [Administrador de Commerce en la experiencia unific
 
 ## Diciembre de 2026: #2 de la versión {#latest}
 
-[!BADGE espacio aislado]{type=Caution tooltip="Actualmente, los elementos enumerados solo están disponibles en entornos de espacio aislado. Adobe hace que las nuevas versiones estén disponibles primero en entornos limitados para proporcionar tiempo a las pruebas de los próximos cambios antes de que el lanzamiento esté disponible en los entornos de producción."}
+<!-- [!BADGE Sandbox]{type=Caution tooltip="The items listed are currently only available in Sandbox environments. Adobe makes new releases available in Sandbox environments first to provide time to test upcoming changes before the release is available on Production environments."} -->
 
-<!-- [!BADGE Production]{type=Neutral tooltip="The items listed are currently available in Production environments."} -->
+[!BADGE Producción]{type=Neutral tooltip="Los elementos enumerados están disponibles actualmente en entornos de producción."}
 
-Los siguientes elementos se lanzarán a los entornos de producción el 8 de diciembre de 2026.
+Los siguientes elementos se lanzaron a los entornos de producción el 8 de diciembre de 2026.
 
 >[!BEGINSHADEBOX]
 
 ### Adjuntar archivos PDF a correos electrónicos personalizados
 
-El extremo REST [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email/) ahora acepta una matriz `attachments` opcional, que le permite enviar archivos, como una etiqueta de retorno, con un correo electrónico. <!-- ACCS-2224 -->
+El extremo REST [`POST /V1/custom-email/send`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/custom-email#attach-files-to-an-email) ahora acepta una matriz `attachments` opcional, que le permite enviar archivos, como una etiqueta de retorno, con un correo electrónico. <!-- ACCS-2224 -->
 
 1. Cargue el archivo con los [extremos de carga prefirmados](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/s3-uploads), estableciendo `mediaResourceType` en `CUSTOM_EMAIL_ATTACHMENT`.
 1. Envíe el `key` devuelto por la carga en la matriz `attachments`, con un `filename` opcional para mostrar al destinatario.
 
 ### Cancelar los elementos de pedido seleccionados
 
-El nuevo extremo REST `POST /V1/orders/:orderId/cancel-items` cancela los elementos de pedido seleccionados sin afectar al resto del pedido.<!-- ACCS-2379, ACCS-2380 -->
+El nuevo extremo REST [`POST /V1/orders/:orderId/cancel-items`](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/order-management#cancel-selected-order-items) cancela los elementos de pedido seleccionados sin afectar al resto del pedido. <!-- ACCS-2379, ACCS-2380 -->
 
 La cancelación de los artículos seleccionados no anula los pagos ni los déclencheur de los webhooks de cancelación de pedidos completos.
 
@@ -113,12 +113,6 @@ Los webhooks de recopilación de totales y de recaudación de impuestos fuera de
 * Las líneas de producto en `oopQuote.items` de la carga útil del gancho web de recaudación de impuestos incluyen `line_key` del elemento de carro de compras coincidente. <!-- CEXT-7102, ACCS-2275 -->
 * En las respuestas de precio de artículo y descuento, haga referencia a un artículo sin guardar por su `line_key`. Use `line_key` en lugar de `item_id` en una entrada de `price_updates` o claves de línea de lista en `discount_item_id_array`.
 * Los elementos del carro de compras en las cargas del gancho web de recopilador de totales fuera de proceso ahora incluyen `is_virtual`, lo que incluye elementos que no se guardan. <!-- ACCS-2383 -->
-
-### Enumeración de las cadenas de edición de pedidos de un cliente
-
-El nuevo objeto de GraphQL `Customer.order_chains` enumera las cadenas de edición de pedidos de un cliente, un pedido original y todos los pedidos editados a partir de él, para la vista de tienda actual. Primero se enumeran las cadenas con la actividad más reciente. <!-- ACCS-2226, ACCS-2248 -->
-
-Para habilitar esta función, póngase en contacto con el administrador de satisfacción del cliente de Adobe Commerce o cree un ticket de asistencia.
 
 ### Marcar tarifas de envío como no disponibles
 
@@ -132,7 +126,7 @@ El nuevo enlace web sincrónico `plugin.magento.out_of_process_payment_methods.a
 
 ### Recuperar productos comparados para la creación de pedidos de administración
 
-Los nuevos extremos REST de administrador devuelven los productos comparados de un cliente, de modo que una página Crear pedido personalizada creada con [!DNL Admin UI SDK] puede agregarlos al carro de compras.
+Los nuevos [extremos REST de administrador](https://developer.adobe.com/commerce/webapi/rest/saas-integrations/customer-compare-lists) devuelven los productos comparados de un cliente, por lo que una página Crear pedido personalizada creada con [!DNL Admin UI SDK] puede agregarlos al carro de compras.
 
 * `GET /V1/customers/:customerId/compare-list/items` devuelve los productos de la lista de comparación del cliente. <!-- ACCS-2331 -->
 
@@ -147,7 +141,7 @@ Esta característica requiere que [habilite informes](https://experienceleague.a
 
 ### Establecer fechas de caducidad para cupones individuales
 
-Las reglas de precios del carro de compras que utilizan un cupón específico ahora pueden establecer una fecha de caducidad para cada código de cupón. <!-- CCSAAS-5883 -->
+Las reglas de precios del carro de compras que usan un cupón específico ahora pueden establecer una [fecha de caducidad para cada código de cupón](https://experienceleague.adobe.com/es/docs/commerce-admin/marketing/promotions/cart-rules/price-rules-cart-coupon#coupon-expiration-dates). <!-- CCSAAS-5883 -->
 
 Para usar fechas de caducidad de cupones, active **[!UICONTROL Use individual coupon expiration dates]** en la regla de precios del carro de compras. Esta opción está disponible para [!UICONTROL Specific Coupon] reglas que no generan automáticamente códigos de cupones.
 

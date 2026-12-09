@@ -1,6 +1,6 @@
 ---
-title: Introducción a [!DNL Live Search]
-description: Conozca los requisitos del sistema y los pasos de instalación para [!DNL Live Search] desde Adobe Commerce.
+title: Instalar o actualizar [!DNL Live Search]
+description: Conozca los requisitos del sistema y los pasos para instalar o actualizar [!DNL Live Search] desde Adobe Commerce.
 autotag-review: '2026-06-17T15:08:59.000Z'
 role: Admin, Developer
 exl-id: 45b985f1-9afb-4a07-93e8-f2fe231c5400
@@ -41,16 +41,16 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 last-update: 2026-09-16
-source-git-commit: f6d90c3e1f57fbae87c87645c6914c19c4b731b7
+source-git-commit: 70a28237d3c5b35e70f47002b7c1f3066f9c125d
 workflow-type: tm+mt
-source-wordcount: '2978'
+source-wordcount: '2987'
 ht-degree: 0%
 ---
-# Configurado correctamente con [!DNL Live Search]
+# Instalar o actualizar [!DNL Live Search]
 
 Adobe Commerce [!DNL Live Search] y [[!DNL Catalog Service]](../catalog-service/guide-overview.md) trabajan juntos para proporcionar una solución de búsqueda eficaz, relevante e intuitiva. Esta solución permite a sus clientes encontrar exactamente lo que necesitan, rápidamente. Específicamente, [!DNL Catalog Service] muestra los datos del catálogo para servicios SaaS, como [!DNL Live Search] para usar.
 
-Este artículo proporciona instrucciones paso a paso para implementar [!DNL Live Search] con [!DNL Catalog Service].
+Este artículo proporciona instrucciones paso a paso para implementar [!DNL Live Search] con [!DNL Catalog Service]. Para actualizar una instalación existente, consulta [Actualizando Live Search](#updating-live-search).
 
 ## Público
 
@@ -306,7 +306,7 @@ Al cambiar esta configuración, aparece el mensaje `Page cache is invalidated`. 
    - Haga clic en el vínculo **[!UICONTROL Cache Management]** en el mensaje situado encima del área de trabajo.
    - En la barra lateral _Admin_, vaya a **[!UICONTROL System]** > _[!UICONTROL Tools]_>**[!UICONTROL Cache Management]**.
 
-1. Seleccione la **configuración** [!UICONTROL Cache Type] y haga clic en **[!UICONTROL Flush Magento Cache]**.
+1. Select la **configuración** [!UICONTROL Cache Type] y haga clic en **[!UICONTROL Flush Magento Cache]**.
 
    Los cambios en la tienda son inmediatos después de vaciar la caché.
 
@@ -348,7 +348,7 @@ En esta situación, puede personalizar JavaScript para sus propias necesidades y
 - [Repositorio de widgets PLP](https://github.com/adobe/storefront-product-listing-page)
 - [Buscar repositorio de barra](https://github.com/adobe/storefront-search-as-you-type)
 
-## Actualizando [!DNL Live Search]
+## Actualizando [!DNL Live Search] {#updating-live-search}
 
 Antes de actualizar [!DNL Live Search], compruebe la versión de [!DNL Live Search] que se instaló con Composer.
 
