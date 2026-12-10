@@ -1,12 +1,12 @@
 ---
-source-git-commit: 06042742e80262e45d6f0ccd11036d48a861f267
+source-git-commit: 2dfbe2a0e2f608fd7ba24e88673c97cc581c2292
 workflow-type: tm+mt
-source-wordcount: '443'
+source-wordcount: '430'
 ht-degree: 0%
 ---
 <!--
 SOURCE OF TRUTH: Edit this file in the commerce.en repo:
-https://github.com/Adobe-Enterprise-Docs/commerce.es-ES/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
+https://github.com/Adobe-Enterprise-Docs/commerce.en/blob/main/help/_includes/ccdm-shared/merchandising/facets/add.md
 
 This content is shared by the Adobe Commerce Optimizer Guide (commerce.en) and the
 Merchandising Services with CCDM Guide (commerce-admin.en). Changes made in commerce.en
@@ -72,7 +72,7 @@ El fijador cambia de color cuando se hace clic y se usa para mover la faceta a l
 1. Haga clic en **Eliminar**.
 1. Cuando se le pida que confirme, haga clic en **Eliminar faceta**.
 
-   La faceta eliminada desaparece inmediatamente de las solicitudes de tienda no almacenadas en caché. Las solicitudes en caché pueden seguir mostrándose durante un máximo de 15 minutos.
+   La faceta eliminada desaparece de la tienda inmediatamente.
 
 ## Más información
 
