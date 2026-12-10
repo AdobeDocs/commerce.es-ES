@@ -19,9 +19,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 95022b175b70240714e2fee79f08c149907beabf
+source-git-commit: a962370edc2bb3d4632f87098c4dcbd39254e111
 workflow-type: tm+mt
-source-wordcount: '2389'
+source-wordcount: '2400'
 ht-degree: 0%
 ---
 # Configuración de Live Search
@@ -196,7 +196,7 @@ En la siguiente sección se describen las opciones de configuración de Commerce
 | Tiendas > Configuración > Catálogo > Buscar en el catálogo > Longitud mínima de la consulta | Número mínimo de caracteres permitidos en una búsqueda en el catálogo. | Sí | Sí |
 | Tiendas > Configuración > Catálogo > Buscar en el catálogo > Productos por página en la cuadrícula Valores permitidos | Determina el número de productos mostrados en la vista de cuadrícula. | Sí | Sí |
 | Tiendas > Configuración > Catálogo > Buscar en el catálogo > Productos por página en el valor predeterminado de la cuadrícula | Determina el número de productos mostrados por página de forma predeterminada en la vista de cuadrícula. | Sí. Máx. 100 productos | Sí. Máx. 100 productos |
-| Tiendas > Configuración > Catálogo > Inventario > Mostrar productos sin existencias | Muestra los productos sin existencias. | Sí | Sí |
+| Tiendas > Configuración > Catálogo > Inventario > Mostrar productos sin existencias | Muestra los productos sin existencias. No disponible en el administrador de [!DNL Adobe Commerce as a Cloud Service]. Consulte [Administrar productos sin existencias](manage-out-of-stock-products.md#api-filter). | Sí | Sí |
 | Tiendas > Configuración > Moneda > Moneda de visualización predeterminada | La divisa principal utilizada para mostrar los precios. | Sí | Sí |
 | Tiendas > Configuración > General > Configuración de Divisa > Opciones de Divisa > Divisa Base | La divisa principal utilizada para todas las transacciones de pago en línea. | Sí | Sí |
 

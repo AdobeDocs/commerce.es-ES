@@ -23,9 +23,9 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 76e77db86adecdbd3be76040970c0d0899c34cdc
+source-git-commit: 972fd39b5fea0a15f33cb9035cc796ff061bf511
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '495'
 ht-degree: 0%
 ---
 # Administración de productos sin existencias
@@ -40,17 +40,23 @@ El atributo de Adobe Commerce Stock `quantity_and_stock_status` no se admite com
 
 Utilice uno de los siguientes métodos para ocultar los productos sin existencias.
 
-### Configuración de Commerce
+### Configuración de Commerce {#commerce-configuration}
 
-1.Desde *Admin*, vaya a **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**.
+Utilice la configuración de inventario para ocultar los productos sin existencias de las consultas de tienda que pasan por el widget PLP.
 
-1.Establezca **[!UICONTROL Display Out of Stock Products]** en **[!UICONTROL No]**.
+>[!IMPORTANT]
+>
+>La configuración **[!UICONTROL Display Out of Stock Products]** solo está disponible en [!DNL Adobe Commerce] en la infraestructura en la nube y en línea. No está disponible en el administrador de [!DNL Adobe Commerce as a Cloud Service]. Para [!DNL Adobe Commerce as a Cloud Service], usa el [filtro API](#api-filter) en su lugar.
+
+1. Desde *Admin*, vaya a **[!UICONTROL Stores]** > _[!UICONTROL Settings]_>**[!UICONTROL Configuration]**>**[!UICONTROL Catalog]**>**[!UICONTROL Inventory]**.
+
+1. Establezca **[!UICONTROL Display Out of Stock Products]** en **[!UICONTROL No]**.
 
 1. Haga clic en **[!UICONTROL Save Config]**.
 
-Cuando **[!UICONTROL Display Out of Stock Products]** se establece en `No`, [!DNL Live Search] agrega `inStock = 'no` a las consultas de tienda a través del widget PLP, por lo que no se devuelven productos sin existencias.
+Cuando **[!UICONTROL Display Out of Stock Products]** se establece en `No`, [!DNL Live Search] agrega un filtro `inStock` = `true` a las consultas de tienda a través del widget PLP, de modo que no se devuelven productos sin existencias.
 
-### Filtro de API
+### Filtro de API {#api-filter}
 
 Cuando llame directamente a la API [!DNL Live Search] (GraphQL o REST), filtre los productos sin existencias de forma explícita, por ejemplo:
 
