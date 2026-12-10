@@ -17,13 +17,11 @@ role_v2:
 topic_v2:
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 0a8adc9dc2c13e0f74fa21b0fbdeb3b904a9bcc6
+source-git-commit: f04d6b923f27116409c9b3b51a3431c8053653df
 workflow-type: tm+mt
-source-wordcount: 2878
+source-wordcount: '2833'
 ht-degree: 0%
-
 ---
-
 # Añadir reglas
 
 Para generar una regla, el primer paso es utilizar el editor de reglas para definir las condiciones en el texto de consulta del comprador que almacenan en déclencheur los eventos asociados. A continuación, complete los detalles de la regla, pruebe los resultados y publique la regla.
@@ -31,7 +29,7 @@ Para generar una regla, el primer paso es utilizar el editor de reglas para defi
 ## Añadir una regla
 
 1. En el Administrador, vaya a **Marketing** > SEO y búsqueda > **[!DNL Live Search]**.
-1. Establezca **Scope** para identificar la [vista del almacén](https://experienceleague.adobe.com/es/docs/commerce-admin/start/setup/websites-stores-views#scope-settings) donde se aplica la regla.
+1. Establezca **Scope** para identificar la [vista del almacén](https://experienceleague.adobe.com/en/docs/commerce-admin/start/setup/websites-stores-views#scope-settings) donde se aplica la regla.
 1. Haga clic en el área de trabajo **Buscar comercialización**.
 1. Haga clic en **Agregar regla** para iniciar el editor de reglas.
 
@@ -75,7 +73,7 @@ Inicialmente, el panel de prueba procesa la consulta desde el cuadro de búsqued
 1. Para generar una regla con varias condiciones, haga clic en **Agregar condición**.
 Una regla puede tener hasta diez condiciones. El operador lógico que une dos condiciones se basa en la configuración actual de *Match*. De manera predeterminada, *Match* es `All` y el operador lógico es `AND`.
 
-1. Seleccione la segunda condición e introduzca el texto de consulta requerido.
+1. Select la segunda condición e introduzca el texto de consulta requerido.
 
 1. Para cambiar la lógica de la regla, cambie la configuración **Match** para determinar en qué medida los criterios de búsqueda del comprador deben coincidir con la condición de consulta. Establezca **Match** en una de las siguientes opciones:
 
@@ -104,7 +102,7 @@ Los propietarios de tiendas pueden configurar los siguientes tipos de estrategia
 * Tendencia: revisa los eventos de vista de página de las últimas 72 horas para los eventos en segundo plano y 24 horas para los eventos en primer plano.
 * Ninguno: los productos se ordenan por relevancia.
 
-Seleccione el tipo de estrategia para la regla. La ventana **[!UICONTROL Test your rule]** muestra los resultados esperados.
+Select especifica el tipo de estrategia para la regla. La ventana **[!UICONTROL Test your rule]** muestra los resultados esperados.
 
 ### Señales de comportamiento para productos y variantes configurables {#behavioral-signals-variants}
 
@@ -143,10 +141,6 @@ Use este control para equilibrar la fuerza con la que las **señales de comporta
 
 Use **pin**, **boost** o **bury** cuando necesite productos específicos en posiciones exactas o visibilidad garantizada, independientemente de las señales de todo el catálogo. **[!UICONTROL Intelligent Ranking Boost]** ajusta un peso de comportamiento **global** para esa regla; no reemplaza el control de nivel SKU.
 
->[!NOTE]
->
-> Un **[!UICONTROL Intelligent Ranking Boost]** alto puede pesar más que un **aumento manual** en el mismo producto. Si un SKU potenciado se clasifica por debajo de lo esperado en **[!UICONTROL Test your rule]** o en la tienda, baja **[!UICONTROL Intelligent Ranking Boost]** o **fija** el producto a una posición específica. Cualquier cambio hace que el producto clasificado manualmente pase a una posición superior en los resultados.
-
 ### Funcionamiento de la puntuación de clasificación inteligente (búsqueda)
 
 Para **reglas de búsqueda** (y la consulta de prueba en el editor de reglas), la clasificación inteligente determina el orden final del producto combinando dos factores clave: **relevancia textual** y **señales de comportamiento**. Comprender cómo interactúan estos factores le ayuda a establecer expectativas realistas en los resultados de búsqueda.
@@ -184,7 +178,7 @@ Consulte [reglas de búsqueda](./best-practice.md#search-rules) para obtener inf
 * Si los resultados de clasificación inteligente no se correlacionan con las ventas reales o el rendimiento de visualización, confirme que todas las variantes de producto relevantes se asignan a la categoría que se está revisando. Las asignaciones de categoría de variante que faltan son una causa común y fácilmente ignorada de comportamiento de clasificación inesperado. Vea [Señales de comportamiento para productos y variantes configurables](#behavioral-signals-variants).
 * Para asegurarse de que la clasificación inteligente funciona correctamente, asegúrese de que **Peso de búsqueda** para cualquier atributo de producto que se utilice para la búsqueda o el filtrado (facetas) sea `5` o menos. Para encontrar esta configuración en el administrador de [!DNL Commerce]:
 
-  1. Seleccione **Tiendas** > _Atributos_ > **Producto**.
+  1. Select **Almacena** > _Atributos_ > **Producto**.
   1. Busque el atributo como, por ejemplo, &quot;nombre&quot;.
   1. En la página **Información de atributo** > **Propiedades de tienda**, establezca el valor de la búsqueda en `5` o menos.
 
