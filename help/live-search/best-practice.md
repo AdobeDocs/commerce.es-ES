@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Data collection
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 82da0a6749a2c3e6496992a6450c9ea0e7070b17
+source-git-commit: 41eabd906260d2e48fd86f830ae6ca87c6359e22
 workflow-type: tm+mt
-source-wordcount: '3008'
+source-wordcount: '3023'
 ht-degree: 0%
 ---
 # Prácticas recomendadas
@@ -195,7 +195,7 @@ Asegúrese de que cada producto tenga contenido relevante dentro de cada atribut
 
 #### Resolución de problemas
 
-Si los resultados de búsqueda parecen aleatorios o irrelevantes, utilice esta lista de comprobación antes de escalar como defecto de producto:
+Si los resultados de búsqueda parecen aleatorios o irrelevantes, utilice esta lista de comprobación antes de escalar como defecto de producto. Para escenarios de clasificación específicos, como una clasificación de producto principal debajo de sus accesorios, consulte [Solucionar problemas [!DNL Live Search]](playbook.md#relevance).
 
 1. **Revisar la configuración de atributos en los que se puede buscar:**
 
