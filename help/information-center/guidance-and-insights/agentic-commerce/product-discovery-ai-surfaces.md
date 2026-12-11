@@ -55,7 +55,7 @@ Es posible que el catálogo contenga exactamente lo que necesita este comprador.
 
 La oportunidad de influir en una decisión de compra se puede perder incluso antes de que el comprador visite su tienda.
 
-La investigación de Adobe [octubre de 2026](https://business.adobe.com/es/blog/ai-traffic-higher-revenue-per-visit-retail-holiday) muestra que el tráfico referido por IA a sitios web de minoristas de EE. UU. creció un 71 % año tras año en septiembre de 2026. Estas visitas generaron un 83 % más de ingresos por visita que el tráfico de fuentes distintas de AI.
+La investigación de Adobe [octubre de 2026](https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday) muestra que el tráfico referido por IA a sitios web de minoristas de EE. UU. creció un 71 % año tras año en septiembre de 2026. Estas visitas generaron un 83 % más de ingresos por visita que el tráfico de fuentes distintas de AI.
 
 Para las empresas de comercio, esto representa más que una fuente emergente de tráfico. Presenta un nuevo entorno competitivo en el que la capacidad de los sistemas de IA para descubrir, comprender y recomendar productos cobra cada vez más importancia para la adquisición de clientes.
 
@@ -183,7 +183,7 @@ Adobe Commerce aborda estos requisitos complementarios mediante dos funciones na
 
 ### Enriquecimiento de PDP: haga que las características de su producto sean reconocibles
 
-[Enriquecimiento de página de detalles del producto](https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment) ayuda a los rastreadores de IA a acceder a una representación más completa de la información disponible en su catálogo comercial.
+[Enriquecimiento de página de detalles del producto](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment) ayuda a los rastreadores de IA a acceder a una representación más completa de la información disponible en su catálogo comercial.
 
 Adobe Commerce genera una carga útil de datos de producto estructurada que contiene información como atributos de producto, especificaciones, variantes, opciones y relaciones de categoría.
 
@@ -205,7 +205,7 @@ Para los comerciantes, esto ayuda a:
 
 ### Enriquecimiento del catálogo: conectar las características del producto con la intención del comprador
 
-[Enriquecimiento del catálogo](https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment) ayuda a los comerciantes a mejorar la comprensión de los productos al transformar la información de productos existente en nombres y descripciones centrados en los compradores.
+[Enriquecimiento del catálogo](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment) ayuda a los comerciantes a mejorar la comprensión de los productos al transformar la información de productos existente en nombres y descripciones centrados en los compradores.
 
 La capacidad utiliza información del catálogo para generar contenido que comunique las ventajas del producto, las capacidades de y las aplicaciones reales.
 
@@ -229,7 +229,7 @@ Las necesidades del comprador no son estáticas. Los eventos de temporada, los c
 
 Un comerciante de muebles que se prepara para la temporada de regreso a la escuela puede priorizar escritorios compactos y asientos adecuados para el alojamiento de los estudiantes. Un comerciante de calzado que se prepara para el invierno puede centrarse en productos con características comprobadas de resistencia a la intemperie.
 
-[Brand Governance](https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance) permite a los comerciantes definir los requisitos para el contenido de catálogo generado, incluidos el tono, la terminología, el uso de mayúsculas y las reglas específicas de la campaña. Adobe Commerce permite a los comerciantes priorizar el enriquecimiento mediante señales de tráfico reales o seleccionar manualmente productos para iniciativas comerciales específicas.
+[Brand Governance](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/brand-governance) permite a los comerciantes definir los requisitos para el contenido de catálogo generado, incluidos el tono, la terminología, el uso de mayúsculas y las reglas específicas de la campaña. Adobe Commerce permite a los comerciantes priorizar el enriquecimiento mediante señales de tráfico reales o seleccionar manualmente productos para iniciativas comerciales específicas.
 
 Esto hace que el enriquecimiento de productos sea una actividad continua controlada por el comerciante en lugar de un ejercicio único de optimización de contenidos.
 
@@ -239,10 +239,10 @@ El diagrama de infografía ![presenta el ciclo vital de descubrimiento de produc
 
 ## Comience a preparar su tienda para el descubrimiento de productos impulsado por IA
 
-Explore las [funcionalidades de Adobe Commerce](https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/guide-overview) para empezar:
+Explore las [funcionalidades de Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/guide-overview) para empezar:
 
-- [Enriquecimiento de página de detalles del producto](https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment): haga que las características de producto estructuradas sean accesibles para los rastreadores de IA.
-- [Enriquecimiento del catálogo](https://experienceleague.adobe.com/es/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment): mejore los nombres y las descripciones de los productos para que se ajusten mejor a las intenciones del comprador.
+- [Enriquecimiento de página de detalles del producto](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/pdp-enrichment/pdp-enrichment): haga que las características de producto estructuradas sean accesibles para los rastreadores de IA.
+- [Enriquecimiento del catálogo](https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/catalog-enrichment/catalog-enrichment): mejore los nombres y las descripciones de los productos para que se ajusten mejor a las intenciones del comprador.
 
 Las empresas de Commerce pueden empezar evaluando sus catálogos en relación con tres preguntas fundamentales:
 
