@@ -40,9 +40,9 @@ topic_v2:
     internal-label: Implementation
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 94ad94a945c85540c28fd01034699d407322d6c3
+source-git-commit: f87a3d1cd1e8c0923fcf2dc5a763a5c1da4f1251
 workflow-type: tm+mt
-source-wordcount: '3873'
+source-wordcount: '3867'
 ht-degree: 0%
 ---
 # Notas de la versión [!DNL SaaS Data Export Extension]
@@ -60,6 +60,12 @@ Las actualizaciones incluyen:
 >La extensión [!DNL SaaS data export] es una colección de módulos que se instalan automáticamente con [!DNL Live Search], [!DNL Product Recommendations] y [!DNL Catalog Service]. Puede comprobar la versión instalada en el sistema mediante [!DNL Composer]. En algunos casos, es posible que desee actualizar la extensión de exportación de datos en el sistema para recoger correcciones o nuevas funciones sin actualizar la versión del servicio de Commerce.
 
 ## Versiones de 2026 {#release-notes-2026}
+
+### Versión 103.6.4
+
+_16 de diciembre de 2026_
+
+![Corrección](../assets/fix.svg) corrigió una condición que hacía que fallara la compilación de inyección de dependencia. <!--MDEE-1501-->
 
 ### Versión 103.6.3
 
