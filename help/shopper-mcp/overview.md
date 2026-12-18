@@ -6,7 +6,7 @@ feature: Storefront, Integration
 recommendations: noCatalog
 product_v2:
   - id: b974b164-8a4e-43b8-a9e2-8e67ec131677
-    internal-label: Commerce on Prem
+    internal-label: Commerce
   - id: cdf0c6dd-1717-4e20-9530-a24eee57088b
     internal-label: Commerce on Cloud
   - id: de2e2e68-c5d7-4efe-be7b-27528698f06b
@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1e9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: 62592cc7a81ed0c52f9b675f069a1401e60645d6
+source-git-commit: 006b1c7eca1622f6e8eb4695a8df175de262fa99
 workflow-type: tm+mt
-source-wordcount: '660'
-ht-degree: 1%
+source-wordcount: '725'
+ht-degree: 0%
 ---
 
 # Información general sobre Shopper MCP Server
@@ -60,7 +60,7 @@ Para ver las herramientas y dependencias detrás de cada escenario, consulte la 
 
 El siguiente vídeo muestra un asistente de compra de demostración que utiliza Shopper MCP Server para realizar el descubrimiento de productos, la administración del carro de compras y el cierre de compra en una sola conversación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492317?captions=spa)
+>[!VIDEO](https://video.tv.adobe.com/v/3492285)
 
 ## Disponibilidad por implementación {#availability}
 
@@ -77,9 +77,11 @@ La disponibilidad de la herramienta también depende de la habilitación de func
 
 | Implementación | Regiones compatibles | Otras regiones |
 | --- | --- | --- |
-| [!DNL Adobe Commerce as a Cloud Service] | América del Norte (NA) y la Unión Europea (UE) | Muy pronto |
-| [!DNL Adobe Commerce Optimizer] | América del Norte (NA) y la Unión Europea (UE) | Muy pronto |
+| [!DNL Adobe Commerce as a Cloud Service] | América del Norte (NA), Unión Europea (UE), Australia (AU), Reino Unido (UK), Singapur (SG), India (IN) y Japón (JP) | Muy pronto |
+| [!DNL Adobe Commerce Optimizer] | América del Norte (NA), Unión Europea (UE), Australia (AU), Reino Unido (UK), Singapur (SG), India (IN) y Japón (JP) | Muy pronto |
 | [!DNL Adobe Commerce] en infraestructura en la nube o local | América del Norte (NA) | Todas las regiones ruta a América del Norte |
+
+Las herramientas de pago y envío solo están disponibles para el acceso anticipado en Norteamérica (NA), la Unión Europea (UE), el Reino Unido (Reino Unido), Singapur (SG) y Australia (AU). Todavía no están disponibles en la India (IN) y Japón (JP), ni siquiera para el acceso anticipado. Ver [acceso anticipado](early-access.md#regions).
 
 ## Introducción {#get-started}
 
