@@ -4,9 +4,9 @@ description: Permita que los compradores inicien sesión en su cuenta de [!DNL A
 role: Admin, Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: 0a91b6c66de4d395b5fcda90166e63c2570c9304
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1581'
+source-wordcount: '1591'
 ht-degree: 3%
 ---
 
@@ -177,7 +177,7 @@ Para aplicar actualizaciones después de agregar o cambiar las vistas de la tien
 
 Para desactivar el MCP del comprador, haga clic en **[!UICONTROL Deactivate]**.  La desactivación no quita el almacén del Registro.
 
-El entorno de Commerce Services Connector determina el Registro: claves de producción publicadas en producción y claves de zona protegida publicadas en zona protegida.
+El entorno de Commerce Services Connector determina el Registro: claves de producción publicadas en producción y claves de zona protegida publicadas en zona protegida. Para los extremos del Registro, vea [Extremos por región y entorno](connect.md#endpoints).
 
 ## Paso 5: Verificar la configuración {#verify}
 

@@ -4,9 +4,9 @@ description: Incorpore su agente de IA con el registro de MCP, envíe las creden
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 857146011e06d8c810072e2811dbf4a3a79c82c7
 workflow-type: tm+mt
-source-wordcount: '1085'
+source-wordcount: '1091'
 ht-degree: 0%
 ---
 
@@ -23,7 +23,7 @@ Para saber cómo funciona el flujo y lo que configura el comerciante, consulte [
 - Tiene un lugar para almacenar un secreto (la clave de API del agente), como un administrador de secretos.
 - El comerciante le proporcionó el identificador de inquilino (`X-Environment-Id`) y el identificador de vista (`X-View-Id`).
 
-Consulte [Extremos del entorno](aco-merchant.md#endpoints) para ver las URL del registro MCP y del servidor MCP de Shopper.
+Para las direcciones URL de registro de MCP y servidor MCP de Shopper, consulte [Obtener el extremo](../connect.md#get-endpoint) y [Extremos por región y entorno](../connect.md#endpoints).
 
 ## Paso 1: Registro del agente {#register-agent}
 

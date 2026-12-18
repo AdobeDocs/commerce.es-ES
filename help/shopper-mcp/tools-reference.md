@@ -4,9 +4,9 @@ description: Revise las herramientas de descubrimiento de productos, administrac
 role: Developer
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f67470cdd954f660eb4cb0b6e591aff2a88206dc
+source-git-commit: afadc9ce864a922e23ec7931137ee6442e2d87e5
 workflow-type: tm+mt
-source-wordcount: '966'
+source-wordcount: '997'
 ht-degree: 0%
 ---
 
@@ -48,7 +48,7 @@ Para los inquilinos con un cliente OAuth 2.0 en el Registro de MCP, envíe `X-Ag
 
 ## Pago y envío {#checkout}
 
-Las herramientas de pago y envío están en [acceso anticipado](early-access.md).
+Las herramientas de pago y envío están disponibles para [acceso anticipado](early-access.md) solo en Norteamérica (NA), Unión Europea (UE), Reino Unido (Reino Unido), Singapur (SG) y Australia (AU). Todavía no están disponibles en India (IN) y Japón (JP). Consulte [Disponibilidad regional](early-access.md#regions).
 
 | Herramienta | Finalidad | Dependencia o nota |
 | --- | --- | --- |

@@ -4,9 +4,9 @@ description: Conozca qué capacidades de Shopper MCP Server están en acceso ant
 role: Admin, Developer, Leader
 feature: Storefront, Integration
 recommendations: noCatalog
-source-git-commit: f23549f512134e441113cd8ac96480d5cc1cada4
+source-git-commit: 3b5861fd4ff44655e8ecf53de50bbe61aaa146ec
 workflow-type: tm+mt
-source-wordcount: '233'
+source-wordcount: '298'
 ht-degree: 0%
 ---
 
@@ -20,6 +20,12 @@ La detección de productos y la administración del carro de compras suelen esta
 | --- | --- | --- |
 | [Pago y envío](tools-reference.md#checkout) | Herramientas de pago para invitados, que incluyen envío, facturación y selección de métodos de pago, ubicación de pedidos y búsqueda de pedidos para invitados. Ver [Configurar [!DNL Google Pay]](payments-integration.md) para [!DNL Google Pay]. | [!DNL Adobe Commerce] en infraestructura en la nube o local, [!DNL Adobe Commerce as a Cloud Service] |
 | [Herramientas personalizadas](custom-tools/create-server.md) | Sus propias herramientas, creadas en [!DNL Adobe App Builder] y registradas con el servidor MCP de Shopper. Utilice herramientas personalizadas para añadir funcionalidades específicas a la empresa o para incorporar API de otros proveedores, como un servicio de búsqueda de terceros. | [!DNL Adobe Commerce] en infraestructura en la nube o local, [!DNL Adobe Commerce as a Cloud Service]. Se ha planificado la compatibilidad con herramientas personalizadas para [!DNL Adobe Commerce Optimizer]. |
+
+## Disponibilidad regional {#regions}
+
+Las herramientas de pago y envío solo están disponibles para el acceso anticipado en Norteamérica (NA), la Unión Europea (UE), el Reino Unido (Reino Unido), Singapur (SG) y Australia (AU). Todavía no están disponibles en la India (IN) y Japón (JP), ni siquiera para el acceso anticipado.
+
+Hay herramientas personalizadas disponibles para el acceso anticipado en todas las regiones donde Shopper MCP Server esté disponible, para las [implementaciones admitidas](#capabilities). Consulte [Disponibilidad regional](overview.md#regions).
 
 ## Solicitar acceso anticipado {#request}
 
