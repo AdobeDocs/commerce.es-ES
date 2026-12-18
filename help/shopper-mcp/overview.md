@@ -60,7 +60,7 @@ Para ver las herramientas y dependencias detrás de cada escenario, consulte la 
 
 El siguiente vídeo muestra un asistente de compra de demostración que utiliza Shopper MCP Server para realizar el descubrimiento de productos, la administración del carro de compras y el cierre de compra en una sola conversación.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492285)
+>[!VIDEO](https://video.tv.adobe.com/v/3492317?captions=spa)
 
 ## Disponibilidad por implementación {#availability}
 
